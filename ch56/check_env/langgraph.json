@@ -1,0 +1,4 @@
+{
+  "dependencies": ["."],
+  "graphs": {"peek": "./peek.py:graph"}
+}

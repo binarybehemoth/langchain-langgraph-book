@@ -1,0 +1,1070 @@
+# Larch & Lantern support-ticket templates (hand-written seed data).
+# Format: "=== cat=.. urg=.. sent=.. needs=.. channel=.." header, then "Subject: ..", then the body.
+# Gold-label rules used throughout:
+# - Decide the category by the customer's main ask. A faulty or broken product is "defect" whatever remedy is
+#   asked for; "refund" is for money already in motion (refund status, wrong amount, double charge, cancellation).
+# - Wrong item, wrong size or wrong color shipped = "return" (the customer wants it swapped or sent back);
+#   damaged, missing or lost in transit = "delivery".
+# - A defect is "urgent" when there is a safety incident (fire, burn, gas, carbon monoxide, injury, overheating
+#   battery), otherwise "high": the handbook's priority table (hb-050) puts every defective item at High.
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=email
+Subject: Where is order {order}??
+Hi, I ordered the {product} on {placed} and tracking ({tracking}) hasn't moved in {days} days.
+We leave for the coast on Friday. Can someone please check?
+{first}
+
+=== cat=delivery urg=high sent=negative needs=delivered channel=email
+Subject: Says delivered, nothing here
+Hello,
+
+Tracking for {order} says the package was delivered on {delivered}, but there is nothing at my door, nothing in the mailroom and none of the neighbors have it. I checked twice. The {product} was a birthday present for my husband and his birthday is Saturday.
+
+What happens now? Do I have to file something with {carrier} or do you do that?
+
+Thanks,
+{first} {last}
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=chat
+Subject: order status
+hi
+just checking on {order_loose}
+is it still on the way?
+
+=== cat=delivery urg=normal sent=negative needs=delivered channel=email
+Subject: Paid for express, got it days late
+I paid extra for express shipping on {order} specifically because I needed the {product} for a weekend trip. It showed up on {delivered}, after the trip was over. Not happy. Express is supposed to be one or two days. I'd like the express charge back at the very least.
+{first}
+
+=== cat=delivery urg=normal sent=negative needs=delivered channel=form
+Subject: Box arrived crushed
+The box for order {order_loose} arrived with one corner completely caved in and the tape split open. The {product} inside has a dent and a long scuff down one side. I took photos before unpacking it fully. How do you want to handle this? I would prefer a replacement over a refund.
+{first} {last}
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=chat
+Subject: tracking stuck
+my tracking {tracking} has said in transit since {shipped}. nothing else. i need this stuff by thursday for a hunting trip can u guys do somthing
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=email
+Subject: Delivery estimate for {order}
+Good morning,
+Could you tell me roughly when order {order} should arrive? It shipped on {shipped} with {carrier}, but the tracking page doesn't give a delivery date. I'm not worried yet, I just want to plan around being home.
+Thank you,
+{first} {last}
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=email
+Subject: My package
+Dear Sir or Madam,
+
+I placed an order with your company on {placed} for a {product}. My grandson set up the account for me. I received an email saying it was shipped but I do not know how to look up where it is. The number in the email is {tracking}. Could you please tell me when it will come to my house.
+
+Yours sincerely,
+{first} {last}
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=email
+Subject: Shipped to my OLD address
+I just realized order {order} is going to my old apartment. I moved two weeks ago and the checkout still had the old address saved. It shipped {shipped} with {carrier}, tracking {tracking}. Can you redirect it or stop it before it gets delivered? I don't know the new tenants at all.
+{first}
+
+=== cat=delivery urg=normal sent=neutral needs=delivered channel=form
+Subject: Only part of my order arrived
+Hi there - order {order_loose} came today but only one box. The packing slip lists the {product} and it's not in the box. Is it coming separately or was it left out?
+{first} {last}
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=email
+Subject: THIRD time asking - order {order}
+This is the third email I've sent about this. Order {order}, shipped {shipped}, tracking {tracking}. Nothing has moved. Nobody has answered me with anything but "please allow a few more days". I want a real answer today or I'm disputing the charge with my bank.
+{first} {last}
+
+=== cat=delivery urg=low sent=positive needs=shipped channel=chat
+Subject: quick q
+hey! super excited for my {product} lol
+tracking says it's out for delivery today
+do drivers usually come by in the evening? dont want to miss it
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=form
+Subject: No movement
+{tracking} no update in over a week. Plese trace it.
+{first}
+
+=== cat=delivery urg=normal sent=negative needs=delivered channel=email
+Subject: Left in the rain
+The driver left my parcel at the bottom of the driveway on {delivered}, in the rain. The cardboard was soaked through. The {product} looks okay from what I can see, but the packaging is ruined and I'm not sure everything inside survived. Can you ask {carrier} to stop doing this? There's a covered porch right there.
+{first}
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=email
+Subject: order not arrive
+Hello. I am order {order} on {placed}. The tracking number {tracking} is show "in transit" many days and not change. Please can you check where is my parcel. I need it for travel to mountain next week.
+Thank you very much
+{first}
+
+=== cat=delivery urg=high sent=negative needs=delivered channel=form
+Subject: Signed for by someone I don't know
+Tracking {tracking} shows the package was delivered on {delivered} and signed for by "R. MORALES". Nobody by that name lives here and I never got it.
+{first} {last}
+
+=== cat=delivery urg=normal sent=positive needs=shipped channel=chat
+Subject: christmas
+Hi! will {order_loose} make it before Christmas? it's a gift for my nephew, he is going to love it :)
+
+=== cat=delivery urg=normal sent=negative needs=shipped channel=chat
+Subject: delivery
+ordered {placed}, stil not here. whats going on
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=email
+Subject: Re: Your order has shipped
+Thanks for the shipping email. The tracking link in it just gives me an error page though. Can you send the tracking number again or tell me who the carrier is?
+
+Sent from my phone
+
+=== cat=delivery urg=normal sent=negative needs=delivered channel=email
+Subject: Damaged in shipping
+Order {order} arrived {delivered}. The outer box had a hole punched through the side, like a forklift went through it, and the {product} has a matching gash. I can't use it like this. Please send a replacement and a return label for the damaged one.
+Thanks
+{first} {last}
+
+=== cat=delivery urg=high sent=negative needs=delivered channel=email
+Subject: Arrived broken, leaving Saturday
+Opened order {order_loose} last night and the {product} was crushed in the box. Clearly happened in transit, the box is flattened on one side. We leave for a 5-day trip on Saturday and I was counting on this. Is there any way to get a replacement sent express? I'll ship the broken one back however you want.
+{first}
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=email
+Subject: Carrier says my parcel is lost
+I called {carrier} about tracking {tracking} and they told me it was probably lost at a sorting center. They said the sender (you) has to open a claim. Can you please do that and either resend the {product} or refund me? It's been {days} days since it shipped.
+{first} {last}
+
+=== cat=delivery urg=low sent=neutral needs=delivered channel=email
+Subject: Did my gift arrive?
+Hi, I sent order {order} to my daughter in another state as a surprise. Tracking says delivered on {delivered} but she hasn't mentioned it and I don't want to spoil it by asking. Was it left at the door or handed to someone? Just curious, nothing urgent.
+{first}
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=email
+Subject: Away when parcel arrives
+Hello, my order {order} is on its way with {carrier} (tracking {tracking}). I'll be out of town until next Wednesday. Can it be held at the depot instead of being left on my porch? I'd hate for it to sit out there for days.
+Thanks,
+{first} {last}
+
+=== cat=delivery urg=high sent=negative needs=delivered channel=chat
+Subject: not recieved
+tracking says deliverd {delivered} but i dont have it. checked everywhere. {order_loose}
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=email
+Subject: Unacceptable shipping time
+I have been a customer for years and this is the worst experience I've had. I ordered on {placed}. It took you days to even ship it ({shipped}), and since then the tracking for {tracking} has shown the same "in transit" status with no new scans. I've checked every morning. I emailed once already and got an auto-reply.
+
+I don't need excuses, I need the {product}. If it can't be found, send another one by express at your cost. If that's not possible, tell me now so I can buy one locally before my trip.
+
+{first} {last}
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=chat
+Subject: upgrade shipping?
+Is it possible to upgrade {order} to express now? It already says shipped but I'd pay the difference
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=email
+Subject: Never got a shipping email
+Hi, I placed order {order} on {placed} and never got a shipping confirmation. Did it go out? Maybe the email went to spam.
+Thanks, {first}
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=form
+Subject: "Delivery exception" on my tracking
+My tracking ({tracking}) shows a delivery exception and something about an address problem. The address on the order is correct, I've lived here 11 years. Nobody contacted me. What do I need to do so this doesn't get sent back to you?
+{first} {last}
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=chat
+Subject: eta
+eta on {order_loose}?
+
+=== cat=delivery urg=high sent=negative needs=delivered channel=email
+Subject: Box arrived empty
+This is a strange one. The box for order {order} came on {delivered}, sealed with your tape, but there was nothing inside except packing paper. No {product}. I have a photo of the empty box. It was a gift for Friday so I'm in a bit of a panic. Please help.
+{first}
+
+=== cat=delivery urg=low sent=positive needs=delivered channel=email
+Subject: Never mind, found it!
+I emailed yesterday about order {order_loose} showing delivered but not here. A neighbor three doors down just brought it over, the driver left it at the wrong house. All good now, sorry for the trouble and thanks for being patient with me!
+{first}
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=email
+Subject: Second box?
+Hello, one box from order {order} arrived but the order has more items than that. Is there a second tracking number? The one I have is {tracking}.
+{first} {last}
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=email
+Subject: Driver can't find my address
+{carrier} left a note saying they couldn't find my house for tracking {tracking}, and that after one more failed try it goes back to the sender. We're on a gravel road but every other company manages fine. Can you add directions to the shipment before tomorrow? Turn left at the red mailbox past the cattle guard, second house on the right.
+{first} {last}
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=form
+Subject: Weather delay?
+We've had a lot of snow here this week. Is order {order_loose} delayed because of that? Tracking hasn't updated since {shipped}. I'm fine waiting, I just want to know it isn't lost.
+{first}
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=chat
+Subject: help with tracking
+hello
+my package {tracking}
+hasnt moved since {shipped}
+i leave for my trip in 3 days
+is there anything u can do??
+
+=== cat=delivery urg=low sent=neutral needs=delivered channel=email
+Subject: Small scuff from shipping, just FYI
+The {product} from order {order} arrived with a small scuff on one side, probably from the box getting knocked around in transit. It doesn't affect anything and I'm keeping it. Just thought you'd want to know your packaging could use a bit more padding.
+{first}
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=email
+Subject: Missed delivery three times
+The driver keeps coming at 11 in the morning when I'm at work. Third attempt notice today for tracking {tracking}, and the note says the parcel will be returned to you if nobody is home next time. Can it be delivered to my work address instead? Or can I pick it up from {carrier} somewhere?
+{first}
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=email
+Subject: Order {order} - 2 weeks, nothing
+two weeks ago i ordered and paid. the {product} shipped with {carrier} on {shipped} and it is still not here. this is way past the 3-6 days on your site. i want it traced or my money back.
+{first} {last}
+
+=== cat=delivery urg=normal sent=negative needs=delivered channel=chat
+Subject: packge damaged
+hi my packge came today all wet and ripped
+the {product} inside seems ok?? but the box was a mess
+should i be worried
+
+=== cat=delivery urg=high sent=negative needs=delivered channel=email
+Subject: Proof of delivery please
+Order {order} shows delivered on {delivered}. I was home all day and nobody came to the door. Can you get the GPS location or the delivery photo from {carrier}? I think it went to the wrong street.
+{first} {last}
+
+=== cat=delivery urg=high sent=neutral needs=delivered channel=form
+Subject: Parcel locker code
+Tracking says my parcel was put in the locker in our building lobby on {delivered}, but I never got the code to open it. Building management says the code comes from the carrier and that the locker sends parcels back after three days, which is tomorrow. Tracking number is {tracking}. Can you help?
+{first} {last}
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=email
+Subject: Checking in on my order
+Hi there! So I ordered the {product} on {placed} for a trip with my sister in a few weeks (our first backpacking trip since college, we're a little nervous). I got the shipping email on {shipped} with tracking number {tracking}, but the last scan was a couple of days ago in a city I've never heard of. Is that normal? I don't want to panic over nothing. If it's just slow that's fine, we've got time.
+
+Thanks so much,
+{first}
+
+=== cat=delivery urg=normal sent=neutral needs=shipped channel=chat
+Subject: tracking not working
+the tracking number {tracking} says "not found" on the carrier site. did you give me the wrong one?
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=email
+Subject: Parcel stuck, trip on Sunday
+Good afternoon. Order {order} left your warehouse on {shipped} and the {carrier} tracking has not shown a single scan since. I've been patient, but we leave for a week of canoe camping on Sunday and the {product} is the one thing we don't have a backup for. Please open a trace or tell me honestly whether I should buy something locally.
+Regards,
+{first} {last}
+
+=== cat=delivery urg=normal sent=negative needs=delivered channel=email
+Subject: Wrong apartment again
+Your carrier left my order {order_loose} with the apartment downstairs again ({delivered}). They were nice enough to bring it up this time, but this is the second order in a row. My unit number is on the label. Can you put a note on my account or tell {carrier}?
+{first}
+
+=== cat=return urg=normal sent=neutral needs=delivered:boots channel=email
+Subject: Exchange for a bigger size
+Hi, the {product} I got in order {order} is too small. I'm usually a 10 and ordered a 10, but my toes hit the front on any downhill. I've only worn them around the house. Can I exchange them for a 10.5?
+Thanks,
+{first} {last}
+
+=== cat=return urg=normal sent=negative needs=delivered channel=email
+Subject: Still no return label
+I started a return for the {product} (order {order}) four days ago and was told a prepaid label would be emailed. Nothing yet, and I checked spam. Can you resend it?
+{first}
+
+=== cat=return urg=normal sent=negative needs=delivered:apparel channel=form
+Subject: Wrong size sent
+I ordered the {product} in a medium and the tag on the one you sent says XL. The packing slip says medium. Please send the right one and tell me how to send this back. I shouldn't have to pay return shipping since it was your mistake.
+{first} {last}
+
+=== cat=return urg=normal sent=neutral needs=delivered:packs channel=chat
+Subject: wrong color
+hi, the {product} came in a different color than i picked
+not a huge deal but i really wanted the green one
+can i swap it?
+
+=== cat=return urg=low sent=neutral needs=delivered channel=email
+Subject: Return window question
+How many days do I have to return the {product}? It arrived on {delivered} and I haven't opened it yet. Still deciding if I really need it.
+{first}
+
+=== cat=return urg=normal sent=neutral needs=delivered channel=form
+Subject: Return request
+I'd like to return the {product} from order {order}. Unused, still in the original packaging. I just ended up not needing it. Please send me a return label.
+{first} {last}
+
+=== cat=return urg=normal sent=negative needs=delivered channel=email
+Subject: Return refused??
+I tried to start a return on your site for the {product} and it says the return window is closed. I bought it on {placed}. I'm pretty sure your policy says 60 days. Can you fix this?
+{first}
+
+=== cat=return urg=normal sent=negative needs=none channel=email
+Subject: Can't return a 2025 Edition jacket
+I bought one of the 2025 Edition shell jackets on sale and it doesn't fit. The return page won't let me select it. Why not? I've never had a shop refuse a return on an unworn jacket with the tags still on.
+{first} {last}
+
+=== cat=return urg=normal sent=neutral needs=delivered:boots channel=email
+Subject: Size exchange after one hike
+Honest question: I wore the {product} on one short hike and they're half a size too tight. Is an exchange still possible? They're clean, I brushed them off.
+{first}
+
+=== cat=return urg=normal sent=neutral needs=delivered:boots channel=chat
+Subject: swap for different boot
+can i exchange my {product} for a different model? same size
+
+=== cat=return urg=normal sent=neutral needs=delivered channel=email
+Subject: Did you get my return?
+I sent back the {product} from order {order} last week with the label you emailed. The return tracking shows it was delivered to your warehouse. Can you confirm it was received and is being processed?
+{first} {last}
+
+=== cat=return urg=normal sent=neutral needs=delivered channel=chat
+Subject: retrun
+how do i retrun somthing? {order_loose}, the {product}. my kid doesnt like it
+
+=== cat=return urg=low sent=neutral needs=delivered channel=email
+Subject: Who pays for the return label?
+If I send back the {product} from my last order, do I pay for the label or is it free? It's not faulty, I just changed my mind.
+{first}
+
+=== cat=return urg=normal sent=neutral needs=none channel=email
+Subject: Returning a gift
+My aunt ordered a sleeping bag for me from your shop and it's too short for me (I'm 6 ft 4). I don't have the order number. Can I still exchange it for the long version?
+{first} {last}
+
+=== cat=return urg=high sent=neutral needs=delivered:boots channel=email
+Subject: Urgent size swap before a trek
+Hi, the {product} from {order} runs small and I need one size up. I fly out for a trek in 6 days. If I send these back today, could the new pair go out as soon as you receive them, or even before? Only worn on carpet, box is perfect.
+Thanks a lot,
+{first}
+
+=== cat=return urg=normal sent=neutral needs=delivered channel=form
+Subject: Returning part of an order
+I want to return just one item from order {order_loose}, the {product}. The rest I'm keeping. Do I need to start the return for the whole order?
+{first} {last}
+
+=== cat=return urg=normal sent=negative needs=delivered:tents channel=email
+Subject: Your return policy is ridiculous
+So I'm told I can't return the {product} because I "used" it. I set it up once in my living room to see if it was the right size. That's not using it. It's spotless. I want to send it back.
+{first}
+
+=== cat=return urg=normal sent=positive needs=delivered channel=email
+Subject: Returning item
+Hello,
+
+My son told me I should write to you. I bought the {product}, but my knees are not what they used to be and I won't be going camping this year after all. It has not been used. Could you tell me how to return it? Your staff have always been very kind to me on the phone.
+
+Best regards,
+{first} {last}
+
+=== cat=return urg=normal sent=positive needs=delivered channel=chat
+Subject: got two of the same
+hi! got the {product} as a gift and also bought one myself haha
+can i return mine? love it btw
+
+=== cat=return urg=normal sent=neutral needs=delivered channel=email
+Subject: Can't print return label
+I don't have a printer. Is there a way to return the {product} without printing the label? Can I show a code at the drop-off point instead?
+{first}
+
+=== cat=return urg=high sent=negative needs=delivered:boots channel=email
+Subject: Where is my exchange pair?
+I sent back my {product} for the next size up almost two weeks ago. Return tracking shows you got it. I still haven't received the new pair or even an email, and I leave for a hut trip next Thursday. What is going on?
+{first} {last}
+
+=== cat=return urg=normal sent=neutral needs=delivered channel=email
+Subject: Return product
+Hello, I want to give back the {product}, order {order}. It is too big for me. It is new, I not use it. How I do this please?
+Regards
+{first}
+
+=== cat=return urg=normal sent=negative needs=delivered channel=form
+Subject: Wrong item in my box
+I ordered the {product} but the box had a kids' rain jacket in it instead. Order {order}. I need the right item sent and a label to send this one back.
+{first}
+
+=== cat=return urg=normal sent=neutral needs=delivered channel=email
+Subject: Return after 5 weeks?
+I know it's been a bit over a month since the {product} arrived. It's still unused with tags. Is there any chance I can still return it? I've been traveling for work and only just opened the box.
+{first} {last}
+
+=== cat=return urg=normal sent=neutral needs=delivered:boots channel=chat
+Subject: return one pair
+ordered the {product} in two sizes to try. keeping the 9, sending back the 9.5. do I need to do anything besides the return form?
+
+=== cat=return urg=normal sent=positive needs=delivered:apparel channel=email
+Subject: Exchange for smaller size
+I love the {product}, the color is even nicer than on the website! Sadly it's a size too big. Can I swap it for a small? If you don't do exchanges on clothing, no problem, I'll return it and reorder.
+{first}
+
+=== cat=return urg=normal sent=negative needs=delivered channel=email
+Subject: return lable expired
+the return lable you sent me says expired when i went to drop it off at the parcel shop. can you send a new one, order {order_loose}. thnks
+{first}
+
+=== cat=return urg=low sent=neutral needs=delivered channel=form
+Subject: Where to drop off a return
+Got my return label for the {product}. Where can I drop off a Pinecrest Parcel package? Do they do pickups from home?
+{first}
+
+=== cat=return urg=normal sent=negative needs=delivered channel=email
+Subject: Mailed my return without the label
+Ugh. I mailed the {product} back to you with my own postage and only afterwards saw the prepaid label in my inbox. The box should reach Quarry Falls this week. Will you still process the return when it gets there?
+{first} {last}
+
+=== cat=return urg=normal sent=neutral needs=delivered:tents channel=chat
+Subject: return
+want to return the {product}, too big for solo trips. nevr used. order {order_loose}
+
+=== cat=return urg=low sent=positive needs=delivered channel=email
+Subject: Thank you for the easy return
+Just a note: the return for my {product} has been really smooth so far, the label came within minutes. Could you confirm when it reaches you? No rush at all.
+{first}
+
+=== cat=refund urg=normal sent=negative needs=delivered channel=email
+Subject: Refund not showing
+You emailed me that my return for {order} was received and refunded. It's been 6 days and nothing on my card. How long does this take?
+{first}
+
+=== cat=refund urg=normal sent=negative needs=order channel=email
+Subject: Charged twice for one order
+My bank statement shows two charges of ${total} from Larch & Lantern on the same day, but I only have one order ({order}). Please refund the duplicate.
+{first} {last}
+
+=== cat=refund urg=high sent=negative needs=delivered channel=email
+Subject: Refund still missing after a month
+I returned the {product} from order {order} more than a month ago. Your warehouse received it, I have the return tracking to prove it. No refund. I've written twice and got "we're looking into it" both times. I want my money back this week.
+{first} {last}
+
+=== cat=refund urg=normal sent=negative needs=delivered channel=email
+Subject: Refund was short
+I got the refund for the {product} but it's almost seven dollars less than what I paid for it. Nobody told me there would be a deduction. What is that for?
+{first}
+
+=== cat=refund urg=normal sent=negative needs=delivered channel=email
+Subject: Shouldn't have paid return shipping
+My {product} was defective (I sent photos, and your agent agreed) and I returned it. But the refund had the return shipping fee taken off. Your own policy says returns of defective items are free. Please refund the difference.
+{first} {last}
+
+=== cat=refund urg=normal sent=neutral needs=order channel=email
+Subject: Refund for cancelled order
+I cancelled order {order} the same day I placed it ({placed}). The cancellation email came through, but I'm not sure whether the refund was issued. Can you confirm?
+{first}
+
+=== cat=refund urg=low sent=neutral needs=delivered channel=form
+Subject: Is shipping refunded too?
+Quick question about my return of the {product}: will the original shipping charge also be refunded, or just the item?
+{first}
+
+=== cat=refund urg=normal sent=negative needs=order channel=chat
+Subject: refund
+wheres my refund?? returned it like 2 weeks ago. {order_loose}
+
+=== cat=refund urg=normal sent=neutral needs=delivered channel=email
+Subject: Refund to a replaced card
+My card was replaced after I placed order {order} (I lost the old one). If you refund to the old card, will the money still reach me? The {product} is on its way back to you.
+{first} {last}
+
+=== cat=refund urg=high sent=negative needs=order channel=email
+Subject: Final notice before I dispute
+This is my third message about the refund for {order}. I was promised it "within 5 business days" and that was three weeks ago. If I don't see ${total} back on my card by Friday I am filing a dispute with my bank.
+{first} {last}
+
+=== cat=refund urg=normal sent=negative needs=delivered channel=email
+Subject: Express fee refund never came
+Your agent Sam told me on chat that the express shipping fee for {order} would be refunded because it arrived late. That was ten days ago and I haven't seen it.
+{first}
+
+=== cat=refund urg=normal sent=neutral needs=order channel=form
+Subject: Placed the same order twice
+My browser froze and I think I placed my order twice. I only want one. Please cancel the duplicate and refund it. The one I want to keep is {order}.
+{first} {last}
+
+=== cat=refund urg=normal sent=negative needs=delivered channel=email
+Subject: Bank can't see the refund
+You say the refund for order {order} was sent on your side. My bank says there is no incoming refund. Can you send me a reference number I can give them?
+{first} {last}
+
+=== cat=refund urg=high sent=negative needs=delivered channel=email
+Subject: Money not return
+Hello. I return the {product} one month ago. Until now my money not come back. Please check order {order}. I am wait very long time.
+{first}
+
+=== cat=refund urg=normal sent=neutral needs=delivered channel=chat
+Subject: refund timing
+hi
+returned the {product} last week
+how long until the refnd shows up
+
+=== cat=refund urg=normal sent=negative needs=order channel=email
+Subject: Charged for a cancelled order
+I cancelled {order} before it shipped and got a confirmation, but my card was still charged ${total} yesterday. That's money I need for rent. Please reverse this.
+{first}
+
+=== cat=refund urg=high sent=neutral needs=delivered channel=email
+Subject: Refund waiting for approval?
+The chat assistant said my refund for the {product} needs a supervisor's approval because it's over a hundred dollars. It's been two business days. Any update?
+{first} {last}
+
+=== cat=refund urg=normal sent=negative needs=order channel=email
+Subject: refund amout wrong
+i got refunded but the amout is wrong. i paid ${total} and only got back part of it, and i returned evrything. order {order_loose}
+{first}
+
+=== cat=refund urg=high sent=negative needs=shipped channel=email
+Subject: Refund for the lost parcel?
+After your trace I was told order {order} was lost and I'd get a refund. That was over two weeks ago and there's still nothing. I don't want a reshipment anymore, I just want my money back.
+{first} {last}
+
+=== cat=refund urg=normal sent=neutral needs=delivered channel=form
+Subject: Refund as store credit?
+For the return of my {product}, can the refund go to store credit instead of my card? I'd rather put it toward a new tent.
+{first}
+
+=== cat=refund urg=low sent=positive needs=delivered channel=email
+Subject: Thanks + refund question
+Thanks for the quick help with my return, Hannah was great. The email says the refund comes within 5 business days. Does that count from today or from when you receive the package? Just so I know when to check.
+{first}
+
+=== cat=refund urg=normal sent=negative needs=order channel=email
+Subject: Charged shipping on a big order
+My order {order} came to ${total} but I was still charged for standard shipping. I thought shipping was free over 75 dollars? Please refund the shipping charge.
+{first} {last}
+
+=== cat=refund urg=low sent=positive needs=order channel=email
+Subject: You refunded me twice
+Hi, honest customer here. I got two refunds for the same return on order {order}. I think one of them is a mistake. Happy for you to take one back, just tell me how.
+{first} {last}
+
+=== cat=refund urg=high sent=negative needs=delivered channel=chat
+Subject: refund AGAIN
+this is the 3rd time im contacting u about my refund for {order_loose}
+3 weeks
+nobody fixes it
+i want a supervisor
+
+=== cat=refund urg=normal sent=neutral needs=none channel=email
+Subject: Who gets the refund for a gift?
+My brother bought me a pack from you and I returned it. Does the refund go to him or to me? He paid. I just want to make sure it doesn't disappear somewhere.
+{first} {last}
+
+=== cat=defect urg=urgent sent=negative needs=none channel=email
+Subject: Stove flared up and singed my glove
+Last night my Spark 2 Stove flared up when I lit it. A ball of flame came out sideways near the valve and singed my glove before I could shut it off. My hand is okay, but it scared the hell out of me and my son was standing right next to it. The canister was screwed on properly and I've used stoves like this for years. I've stopped using it. What should I do with it, and is this a known problem?
+{first} {last}
+
+=== cat=defect urg=high sent=negative needs=none channel=form
+Subject: Igniter on my stove stopped working
+The push-button igniter on my Simmer Pro Stove stopped clicking after maybe six uses. No spark at all. I can still light it with a lighter so it's not the end of the world, but the igniter is why I bought this one. Is this covered?
+{first}
+
+=== cat=defect urg=urgent sent=negative needs=none channel=email
+Subject: Possible carbon monoxide from camp stove
+We used our Twin Burner Camp Stove under our screen shelter on Saturday (sides open) and two of us got bad headaches and felt dizzy within half an hour. The flames were yellow and sooty, not blue like they used to be. We're fine now after getting into fresh air, but I want to report it. Is something wrong with the stove?
+{first} {last}
+
+=== cat=defect urg=high sent=negative needs=none channel=email
+Subject: Battery door keeps falling off
+The battery door on my Trailbeam 300 headlamp won't stay shut. It popped open twice on a night walk and I lost a battery in the leaves. Bought it in May. Is this the thing I heard about a recall?
+{first}
+
+=== cat=defect urg=high sent=negative needs=delivered:tents channel=email
+Subject: Pole snapped on first trip
+One of the poles on my new tent snapped clean through while I was setting it up on our first night out. No wind, no force, just bending it into the clip. Order {order}. I had to splint it with tape to get through the weekend. This is a two-week-old tent. I want a replacement pole or a new tent.
+{first} {last}
+
+=== cat=defect urg=high sent=negative needs=delivered:sleeping-bags channel=form
+Subject: Zipper broke, going out again Friday
+The zipper on my {product} came off the track on the third night and now it won't close at all. I was cold the rest of the trip. I'm heading out again this Friday. Is this covered by warranty, and can you get me a fix or a replacement before then?
+{first}
+
+=== cat=defect urg=high sent=positive needs=none channel=email
+Subject: Hip belt buckle cracked - Ridgeline 65
+Hi folks, the hip belt buckle on my Larch Line Ridgeline 65 Pack cracked across the middle. I've had the pack about three years and honestly it's the best pack I've ever owned, it's been everywhere with me. I believe the Larch Line packs have a lifetime warranty? Could you send a replacement buckle? Happy to send photos.
+{first} {last}
+
+=== cat=defect urg=high sent=negative needs=delivered:sleeping-bags channel=email
+Subject: Bag nowhere near its rating
+Used my {product} last weekend on a night that was well above its temperature rating, with a good pad, base layers and a hat. I was shivering by 2 a.m. Either the bag is defective (the insulation looks clumped near the feet) or the rating is wrong. I'd like this looked at.
+{first}
+
+=== cat=defect urg=high sent=negative needs=none channel=email
+Subject: Pad won't hold air, leaving Thursday
+My Cloudrest Air Pad goes flat in about an hour. I did the bathtub test and can't find a hole, so I think it's the valve. We leave for the Wind Rivers on Thursday. Can you send a replacement quickly? I'll send this one back right away.
+{first} {last}
+
+=== cat=defect urg=high sent=negative needs=delivered:lights channel=chat
+Subject: wont turn on
+my {product} doesnt turn on
+new batteries, tried everything
+got it {delivered} and need it for a night hike tmrw
+
+=== cat=defect urg=high sent=negative needs=delivered:boots channel=email
+Subject: Sole separating at the toe
+The sole on the left {product} is peeling away from the upper at the toe. They're still pretty new, maybe 40 trail miles. That shouldn't happen. What are my options?
+{first}
+
+=== cat=defect urg=urgent sent=negative needs=none channel=email
+Subject: Power bank swelling and very hot
+My Cell 20K Power Bank got extremely hot while charging overnight and the case is now bulging. I unplugged it and put it outside on the concrete. Is it safe to throw away? This could have started a fire in my kid's room.
+{first} {last}
+
+=== cat=defect urg=high sent=negative needs=none channel=email
+Subject: "Waterproof" jacket soaked through
+Wore my Gale Shell Jacket in steady rain for two hours and the shoulders and arms were wet through. Not sweat, it was 40 F and I was walking slowly. Seams look fine from the outside. Is this a defect?
+{first}
+
+=== cat=defect urg=high sent=negative needs=none channel=email
+Subject: Filter housing cracked, trip in 2 days
+The housing on my Quillwater Squeeze Filter has a hairline crack and dirty water drips out around it, so I don't trust it now. We leave Saturday for five days in the backcountry and this is our only filter. Can you ship a replacement fast?
+{first}
+
+=== cat=defect urg=high sent=negative needs=none channel=chat
+Subject: gps freezing
+my trail gps 2 keeps freezin on the map screen, have to pull the batterys out to restart. its like 3 weeks old
+
+=== cat=defect urg=urgent sent=negative needs=none channel=form
+Subject: Gas leaking from stove connection
+When I screw my Flash Cook System onto a new canister I can hear hissing and smell gas, even with the valve closed. I tried two different canisters. I'm not using it anymore. Please advise, this seems dangerous.
+{first} {last}
+
+=== cat=defect urg=urgent sent=negative needs=none channel=email
+Subject: Trekking pole collapsed, I fell
+On a descent yesterday the lever lock on one of my Aluminum Trekking Poles gave way and the pole collapsed under my weight. I fell, sprained my wrist and cut my hand on the rocks. The poles are about two months old and I checked the locks at the trailhead. I want this documented, and I want to know if this has happened to other people.
+{first} {last}
+
+=== cat=defect urg=high sent=negative needs=delivered:packs channel=email
+Subject: Shoulder strap ripped out
+The shoulder strap stitching on my {product} tore loose at the top after one overnight. The load was maybe 25 lb. I have a 4-day trip next week and can't use it like this. Order {order}. What can you do quickly?
+{first}
+
+=== cat=defect urg=high sent=neutral needs=none channel=form
+Subject: Lantern not charging
+My Hearth Lantern stopped charging. The light by the port doesn't come on with any cable I try. It's about 8 months old. Is that under warranty?
+{first}
+
+=== cat=defect urg=high sent=negative needs=none channel=email
+Subject: Handle came loose
+Dear Larch and Lantern,
+
+The handle on my Camp Kettle 1L has come loose and wobbles. I am worried about burning myself when the water is hot, so I have stopped using it. I have not had it very long. Please let me know what to do.
+
+Kind regards,
+{first} {last}
+
+=== cat=defect urg=high sent=negative needs=none channel=chat
+Subject: boots leaking
+hi, my summit waterproof boots leak on the left side after 20 min in wet grass. right one is fine. leaving for a week in the smokies on tuesday, can i get a new pair before that?
+
+=== cat=defect urg=high sent=neutral needs=none channel=email
+Subject: Solar panel output seems low
+My Solar Panel 28W charges my phone very slowly even in full sun, and one of the two ports doesn't work at all. Could it be faulty? I'm home for the winter so there's no rush.
+{first}
+
+=== cat=defect urg=high sent=negative needs=delivered:tents channel=email
+Subject: Tent door zip broken
+Hello, the zip of the door on my {product} is broken, the slider does not close the teeth anymore. I am camping now and the mosquitos come inside. I have two more weeks of trip. Can you send a new one to the campground or other help? Order {order}.
+Thanks
+{first}
+
+=== cat=defect urg=high sent=negative needs=none channel=chat
+Subject: headlamp dead
+my trailbeam 900R wont charge anymore
+usb-c port is loose
+night trail race saturday
+any chance of a fast swap?
+
+=== cat=defect urg=high sent=positive needs=delivered:packs channel=email
+Subject: Small issue with an otherwise great pack
+I love my {product}, it's been on every hike this fall. One of the side compression buckles snapped this week though (no drop or misuse, it just gave out when I tightened it). Could I get a replacement buckle? Happy to send photos. Thanks for making good gear!
+{first}
+
+=== cat=product urg=low sent=positive needs=none channel=email
+Subject: Tent for two adults and a dog
+Hi, we've loved every piece of gear we've bought from you, so you're our first stop! My partner and I backpack with our dog (a 60 lb shepherd mix). Which of your tents would fit all three of us without being too heavy? Is a 2-person enough or should we go for a 3?
+{first}
+
+=== cat=product urg=low sent=neutral needs=product:stoves channel=form
+Subject: Stove at high altitude
+Does the {product} work well at altitude? I'm climbing around 14,000 ft in Colorado in January. Anything I should know about keeping it going in the cold?
+{first} {last}
+
+=== cat=product urg=low sent=neutral needs=product channel=chat
+Subject: back in stock?
+wehn will the {product} be back in stock?
+
+=== cat=product urg=low sent=neutral needs=product:boots channel=email
+Subject: Sizing for {product}
+I'm between a 9.5 and a 10 in most brands and have a wide forefoot. Does the {product} run true to size, or should I size up?
+{first}
+
+=== cat=product urg=low sent=neutral needs=none channel=form
+Subject: Footprint compatibility
+Will the Drift 2 Footprint work with the Ridge 2 tent? I already have that footprint from my old tent.
+{first}
+
+=== cat=product urg=low sent=neutral needs=product:electronics channel=email
+Subject: Can I fly with this?
+Can I take the {product} on a plane in my carry-on? I'm flying to a trek in Nepal next spring.
+{first}
+
+=== cat=product urg=low sent=positive needs=none channel=email
+Subject: Help choosing a sleeping bag for my first winter trip
+Hi! I'm planning my first winter camping trip in the Adirondacks in February (expecting single digits at night). I've been doing three-season trips for a few years and love your gear, my Summit 2 has been amazing. I'm a cold sleeper, 5 ft 5, and I'd rather carry a bit more weight than be miserable. Which bag would you recommend, and do I need a different pad too? Right now I use a self-inflating pad.
+
+Thanks so much!
+{first}
+
+=== cat=product urg=low sent=neutral needs=product channel=chat
+Subject: weight
+packed weight of the {product}?
+
+=== cat=product urg=high sent=neutral needs=product channel=chat
+Subject: in stock + express?
+is the {product} in stock right now?
+if i order express today will it get here by friday? going camping this weekend
+
+=== cat=product urg=high sent=neutral needs=none channel=form
+Subject: Bear canister approval - trip starts Monday
+Is your Larch Line Bear Canister approved for parks that require canisters? The ranger station told us no canister, no permit, and we start our trip on Monday. If it is, I'll order it with express today. Also, will it fit sideways in a 50 liter pack?
+{first} {last}
+
+=== cat=product urg=low sent=positive needs=none channel=email
+Subject: Pack for my 7 year old
+My 7-year-old wants her "own real backpack" for our family hikes (so cute). Is the Kids Trail 15 too big for her? She's on the small side for her age.
+{first}
+
+=== cat=product urg=low sent=neutral needs=product channel=chat
+Subject: question
+does the {product} come with a carry bag or stuf sack? cant tell from the pics
+
+=== cat=product urg=low sent=neutral needs=product:sleeping-pads channel=email
+Subject: Question about pad
+Hello, I want to know if the {product} is good for sleeping on snow. What is the R-value? I will camp in Norway in winter.
+Thank you
+{first}
+
+=== cat=product urg=low sent=neutral needs=none channel=email
+Subject: Try on boots before buying?
+Do you have a store or showroom anywhere near Portland where I can try on hiking boots before ordering? I hate buying boots online without trying them first.
+{first} {last}
+
+=== cat=product urg=low sent=neutral needs=product channel=chat
+Subject: price match?
+do you price match? saw the {product} for less somewhere else
+
+=== cat=product urg=low sent=neutral needs=none channel=form
+Subject: Fuel for the Spark 1
+Does the Spark 1 Stove take the 230 g and 450 g fuel canisters you sell? And can you ship the fuel to Hawaii?
+{first}
+
+=== cat=product urg=low sent=neutral needs=none channel=email
+Subject: Women's pack torso length
+I have a short torso (about 15 inches). Will the Ridgeline 45 Women's Pack adjust down that far? I've had trouble with packs riding too low on my hips.
+{first}
+
+=== cat=product urg=low sent=positive needs=none channel=email
+Subject: Gift idea for my dad
+My dad just retired and wants to start car camping with my mom. I'd love to get them something special from you for Christmas. I'm thinking of the double camp mattress or the double sleeping bag. Which would you pick for two people in their sixties who like their comfort? Thank you, your site is lovely to browse.
+{first}
+
+=== cat=product urg=low sent=neutral needs=none channel=form
+Subject: Does the squeeze filter remove viruses?
+Does the Squeeze Filter remove viruses, or only bacteria? I'm traveling in South America next year and want to know if I need tablets as well.
+{first}
+
+=== cat=product urg=low sent=positive needs=product:apparel channel=email
+Subject: Size for layering
+Love the look of the {product}, it's going on my wish list! Quick question: I'm a medium in regular shirts and want to wear a fleece under it. Should I get a large? I'm 5 ft 10 and 175 lb.
+{first}
+
+=== cat=product urg=low sent=neutral needs=none channel=email
+Subject: Child carrier max weight
+What's the weight limit on the Cairnway Child Carrier? My son is 2, around 30 lb, and still growing.
+{first} {last}
+
+=== cat=product urg=normal sent=negative needs=product channel=email
+Subject: Out of stock again
+The {product} has been out of stock for weeks. I've signed up for the back-in-stock email twice and never got anything. Are you even getting more? I need one before the end of the month.
+{first}
+
+=== cat=product urg=low sent=positive needs=none channel=form
+Subject: Flash Cook System vs Mini
+My little Spark 2 has been a champ for three seasons and I'm finally ready to treat myself. What's the real difference between the Flash Cook System and the Mini, other than the pot size? I cook for one mostly, sometimes two.
+{first}
+
+=== cat=product urg=low sent=neutral needs=none channel=chat
+Subject: gps maps
+does the trail gps 2 have maps for canada or just the us
+
+=== cat=product urg=low sent=positive needs=product:packs channel=email
+Subject: Warranty on packs?
+Thinking about the {product} for a thru-hike next year. Is it true that some of your packs have a lifetime warranty? Which ones? Excited to finally upgrade from my old frame pack!
+{first}
+
+=== cat=account urg=high sent=negative needs=none channel=email
+Subject: Password reset email never arrives
+I've clicked "forgot password" five times today. No email, not in spam or promotions either. I need to log in today to fix the shipping address on an order before it ships, otherwise it goes to my old place. Can you help?
+{first} {last}
+
+=== cat=account urg=urgent sent=negative needs=none channel=email
+Subject: Someone changed the email on my account
+I just got a message that the email address on my Larch & Lantern account was changed to one I don't recognize. I didn't do this and now I can't log in. My card is saved on that account. Please lock it right away.
+{first} {last}
+
+=== cat=account urg=low sent=neutral needs=none channel=form
+Subject: Unsubscribe
+Please take me off your marketing emails. The unsubscribe link at the bottom just loops back to the homepage.
+{first}
+
+=== cat=account urg=normal sent=neutral needs=none channel=email
+Subject: Delete my data
+Hello, I would like my account and all personal data you hold about me deleted. Please confirm when it's done.
+{first} {last}
+
+=== cat=account urg=normal sent=neutral needs=none channel=chat
+Subject: change email
+how do i change the email on my accout? the old one is a work address and im losing it at the end of the month
+
+=== cat=account urg=urgent sent=negative needs=order channel=email
+Subject: Order I didn't place
+I got a confirmation for order {order} for ${total}. I did not place this order. Somebody must be in my account. Please cancel it and tell me what else I need to do. I've already changed my password.
+{first}
+
+=== cat=account urg=low sent=neutral needs=none channel=form
+Subject: Update saved address
+I moved. Where do I change the default shipping address in my profile? I can't find it on my phone.
+{first} {last}
+
+=== cat=account urg=normal sent=negative needs=none channel=chat
+Subject: locked out
+it says my acount is locked after too many tries. i didnt even try that many times?? how do i get back in
+
+=== cat=account urg=normal sent=negative needs=none channel=email
+Subject: Stop emailing me
+I get three emails a week from you. I unsubscribed in October. Stop. If this keeps up I'm reporting you as spam.
+
+=== cat=account urg=normal sent=neutral needs=none channel=email
+Subject: Request for a copy of my data
+I'd like a copy of all personal data your company holds about me, including my order history and any support chats. My account uses this email address.
+{first} {last}
+
+=== cat=account urg=normal sent=positive needs=none channel=email
+Subject: Two accounts
+Ha, apparently I've ordered from you so often that I made two accounts, one under my personal email and one under an old address. Could you merge them so my order history is in one place? Thanks, you guys are the best.
+{first}
+
+=== cat=account urg=normal sent=neutral needs=none channel=email
+Subject: Cannot get into my account
+Hello. I am trying to sign in to see my orders but the website says my password is wrong. I have it written down in my book. I am 78 and not very good with computers. Could someone help me please. My daughter can call you if that is easier.
+{first} {last}
+
+=== cat=account urg=urgent sent=negative needs=none channel=chat
+Subject: weird login alert
+got an email saying new login from a device in another country??
+that wasnt me
+what do i do. pls lock my account
+
+=== cat=account urg=low sent=neutral needs=none channel=form
+Subject: Why do you need my phone number?
+Why does checkout ask for a phone number? Do you share it with anyone? I'd rather not give it out.
+
+=== cat=account urg=normal sent=positive needs=none channel=email
+Subject: Name on account
+Hi! I got married last month (yay) and want to change my last name on my account. Is that something I can do myself or do you need to do it?
+{first} {last}
+
+=== cat=loyalty urg=normal sent=negative needs=delivered channel=email
+Subject: Points not added
+My order {order} was delivered on {delivered} but no Lantern Club points showed up. I've been a member since last spring. Can you check?
+{first}
+
+=== cat=loyalty urg=normal sent=negative needs=order channel=email
+Subject: Voucher didn't apply at checkout
+I redeemed 500 points for a 10 dollar voucher and it didn't come off my order {order}. I was charged the full ${total}. Can you take the 10 off or put my points back?
+{first} {last}
+
+=== cat=loyalty urg=low sent=neutral needs=none channel=chat
+Subject: points
+how many points do i need for a voucher? i have like 380
+
+=== cat=loyalty urg=low sent=positive needs=none channel=form
+Subject: Do points expire?
+Really happy you started the Lantern Club, it's a nice touch. Do my points expire, though? I don't buy very often, maybe once a year.
+{first}
+
+=== cat=loyalty urg=normal sent=negative needs=delivered channel=email
+Subject: Why did my points go down?
+My points balance dropped by a lot this week. I did return the {product}, but I kept everything else from that order. It feels like you took more than you should have.
+{first}
+
+=== cat=loyalty urg=normal sent=neutral needs=order channel=email
+Subject: Points math
+I spent ${total} on order {order} but got fewer points than that. Am I missing something?
+{first} {last}
+
+=== cat=loyalty urg=low sent=positive needs=none channel=email
+Subject: Joining Lantern Club
+Love shopping with you guys. I just found out about Lantern Club. Can I get points for orders I made before I joined?
+{first}
+
+=== cat=loyalty urg=low sent=neutral needs=none channel=chat
+Subject: give points to my friend
+can i transfer my points to my buddy? hes ordering a tent and im not buying anything this year
+
+=== cat=loyalty urg=normal sent=negative needs=none channel=chat
+Subject: voucher code
+my voucher code says invalid at checkout. i just made it from my points 5 min ago
+pls help, my cart is waiting
+
+=== cat=loyalty urg=low sent=neutral needs=none channel=email
+Subject: Cash value of points?
+I'm closing my account soon. Can I get the value of my points paid out? I have around 1,200.
+{first} {last}
+
+=== cat=loyalty urg=normal sent=neutral needs=delivered channel=email
+Subject: Point not receive
+Hello, I buy {product} and it arrive already, but the club point not appear in my account. Can you add please? Order {order}.
+Thank you
+{first}
+
+=== cat=loyalty urg=low sent=positive needs=none channel=form
+Subject: Using two vouchers at once
+I've got 1,000 points saved up (thanks for the great program!). Can I use them as two vouchers on one order?
+{first}
+
+=== cat=other urg=low sent=positive needs=delivered channel=email
+Subject: Wow, that was fast
+Ordered on {placed}, at my door on {delivered}. The {product} is perfect. Just wanted to say thanks, that's better service than I get from shops ten times your size.
+{first}
+
+=== cat=other urg=low sent=neutral needs=none channel=email
+Subject: Wholesale partnership - handmade camp mugs
+Hello Larch & Lantern team,
+
+I run a small pottery studio in Vermont making glazed stoneware camp mugs. We'd love to talk about a wholesale partnership. Who would be the right person to send a line sheet to?
+
+Best,
+{first} {last}
+
+=== cat=other urg=normal sent=neutral needs=none channel=email
+Subject: Press inquiry: local business feature
+Hi, I'm a reporter with a regional news site writing about outdoor businesses in Oregon. Could I speak with one of your founders this week about how the shop started? My deadline is Friday.
+{first} {last}
+
+=== cat=other urg=low sent=neutral needs=none channel=chat
+Subject: hi
+is this the place to ask about the trail closures at the state park
+
+=== cat=other urg=low sent=neutral needs=none channel=form
+Subject: Boost your website traffic 300%
+Dear Business Owner, our search experts can put your website on the first page of results in 30 days. Reply today for a free audit. Limited spots available.
+
+=== cat=other urg=low sent=positive needs=none channel=email
+Subject: Shout out to Mei
+I just wanted to say Mei helped me on chat last week and she was patient, funny and actually solved my problem. Please pass that on to her manager.
+{first} {last}
+
+=== cat=other urg=low sent=negative needs=none channel=form
+Subject: Website feedback
+Your new website filters are terrible on mobile. Every time I pick a size the page jumps back to the top. Not asking for anything, just fix it please.
+{first}
+
+=== cat=other urg=low sent=positive needs=none channel=email
+Subject: Collab idea
+Hey team! I run a small hiking channel (around 40k followers) about budget backpacking in the Pacific Northwest. Big fan of your Larch Line stuff. Would you be open to sending some gear for honest reviews? No pressure, would love to work together.
+{first}
+
+=== cat=other urg=low sent=neutral needs=none channel=email
+Subject: Job opening at the warehouse?
+Hi, I live in Quarry Falls and I'm looking for work. Are you hiring at the warehouse? I have forklift experience.
+{first} {last}
+
+=== cat=other urg=low sent=positive needs=none channel=email
+Subject: Ten years of camping and a thank you
+No question here. My wife and I just finished our tenth season of camping together, and half the gear we used this year came from you. The tent survived a hailstorm in Utah, my wife finally sleeps warm, and the headlamps lasted the whole trip. It's rare to find a shop where things just work. Keep doing what you're doing.
+{first} {last}
+
+=== cat=other urg=low sent=positive needs=none channel=email
+Subject: Raffle donation for our scout troop
+Hello, half our troop's gear closet came from your shop and the kids love it. Our troop is holding a fundraiser raffle in March. Would Larch & Lantern consider donating an item? We'd include your logo on our flyer.
+{first} {last}
+
+=== cat=other urg=low sent=negative needs=none channel=email
+Subject: Too much packaging
+Every order comes in a plastic bag inside a box full of paper stuffing. For an outdoor company that talks about nature all the time, that's a lot of waste. I hope you change this.
+{first}
+
+=== cat=other urg=low sent=neutral needs=none channel=chat
+Subject: lantern repair
+hi do you fix old kerosene lanterns? my grandpas is from the 1950s
+
+=== cat=delivery urg=high sent=negative needs=shipped channel=email
+Subject: Lost parcel, our group trip, and no answers
+Hello,
+
+I'm writing about order {order}, which I placed on {placed} for a group trip I'm leading. It contains the {product}, which one of our participants is borrowing because she doesn't own one. According to your email it shipped on {shipped} with {carrier} under tracking number {tracking}.
+
+Here is the problem. The tracking page has shown the same entry since the day it shipped. I called {carrier} twice. The first person told me to wait, the second told me it was "probably misrouted" and that only the shipper can ask for a trace. I also wrote to you through the website form last week and have not heard back.
+
+We leave in four days. I need one of three things from you today: a trace with a real answer, a replacement sent by express, or a clear statement that neither is possible so I can find something locally. I'm not trying to be difficult, I just have six people depending on this.
+
+{first} {last}
+
+=== cat=defect urg=high sent=negative needs=delivered:tents channel=email
+Subject: Tent seam leaking - also my points?
+Hi,
+
+Two things, the first one is the important one.
+
+We took the {product} from order {order} out for its first real trip last weekend. On the second night it rained steadily for about six hours and water came through along the seam above the door, enough to soak the foot of my sleeping bag. The fly was pitched taut, stakes all in, vents open, and nothing was touching the walls. I've attached photos of the wet seam and a water stain on the floor. I'd like to know whether you'll replace the tent or the fly, and what you need from me.
+
+Second, smaller thing: I don't think I got Lantern Club points for this order. No big deal, but could someone check while you're at it?
+
+Thanks,
+{first} {last}
+
+=== cat=return urg=normal sent=positive needs=delivered channel=email
+Subject: Return for my dad (he's lovely but stubborn)
+Hi there,
+
+Long story short: I bought my dad the {product} for his birthday and he loves the idea of it, but he's decided he's "too old to learn new gear" and wants me to send it back. I've tried. He's not budging. It's still in the box, he only opened the outer packaging to look at it.
+
+Could you send me a return label for order {order}? And if it's possible to swap it for something simpler instead of a refund, I'd love some suggestions, maybe a good camp chair or a warm blanket-style sleeping bag for the back porch. He'll use that.
+
+Thank you so much, your customer service has always been lovely to deal with.
+
+{first}
+
+=== cat=refund urg=high sent=negative needs=delivered channel=email
+Subject: 4 weeks and still no refund (and my points went too)
+I returned the {product} from {order} four weeks ago. You emailed to say it was received. Since then: no refund on my card, but the Lantern Club points for it were removed right away, so clearly someone processed something. How is it that you can take points off in a day but can't send money back in a month? Please fix the refund first, that's what I actually care about.
+{first} {last}
+
+=== cat=delivery urg=high sent=neutral needs=shipped channel=chat
+Subject: tracking hasn't moved
+hi there
+order {order_loose}, shipped {shipped}
+tracking {tracking} still shows the first scan only
+not mad just worried, we leave for the desert on friday
+can someone take a look?
+
+=== cat=other urg=low sent=positive needs=none channel=email
+Subject: A small thank-you from a first-time camper
+Hello,
+
+I'm 54 and went camping for the first time this October, which my kids still can't believe. I was nervous about everything, especially the gear, so I spent a lot of time on your site and emailed your team twice with very basic questions. Both times someone wrote back with a patient, kind answer and never once made me feel silly.
+
+The trip was three nights at a lake about two hours from home. It got colder than forecast, but I was warm, I cooked real meals, and I watched the sun come up over the water from my tent door. I'm already planning the next one.
+
+I don't need anything, I just wanted you to know it made a difference.
+
+Warmly,
+{first} {last}
+
+=== cat=defect urg=high sent=negative needs=delivered:apparel channel=form
+Subject: stitching comming apart
+the stitching on the {product} is comming apart along the side seam, its been washed maybe twice on cold. bought it {placed}. can i get a new one or do i need to send pictures first
+
+=== cat=return urg=normal sent=neutral needs=delivered:sleeping-pads channel=chat
+Subject: exchange pad
+can i exchange the {product} for the wide one?
+its unused, just unrolled it once on the floor to check

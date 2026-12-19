@@ -1,0 +1,7 @@
+{
+  "dependencies": [".", "../.."],
+  "graphs": {
+    "slow": "./graphs.py:slow",
+    "asks": "./graphs.py:asks"
+  }
+}

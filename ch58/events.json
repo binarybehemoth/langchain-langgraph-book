@@ -1,0 +1,121 @@
+[
+ {
+  "event": "updates",
+  "data": {
+   "model": {
+    "messages": [
+     {
+      "id": "larch-2163e89ace67",
+      "type": "ai",
+      "content": "",
+      "tool_calls": [
+       {
+        "id": "call_3a00708e_0_get_order",
+        "name": "get_order",
+        "args": {
+         "order_id": "LL-10423"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "event": "updates",
+  "data": {
+   "tools": {
+    "messages": [
+     {
+      "id": "lc_e734b3f4-0f67-4a3a-b201-b01b5814be9c",
+      "type": "tool",
+      "content": "{\"order_id\": \"LL-10423\", \"status\": \"deli...",
+      "tool_call_id": "call_3a00708e_0_get_order",
+      "status": "success"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "event": "updates",
+  "data": {
+   "model": {
+    "messages": [
+     {
+      "id": "larch-f5d42674c540",
+      "type": "ai",
+      "content": "",
+      "tool_calls": [
+       {
+        "id": "call_9a927608_0_refund_order",
+        "name": "refund_order",
+        "args": {
+         "order_id": "LL-10423",
+         "amount": 54,
+         "reason": "customer request"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "event": "updates",
+  "data": {
+   "__interrupt__": [
+    {
+     "value": {
+      "action_requests": [
+       {
+        "name": "refund_order",
+        "args": {
+         "order_id": "LL-10423",
+         "amount": 54,
+         "reason": "customer request"
+        }
+       }
+      ]
+     },
+     "id": "f899082cac8937344ffacf9bafafc5f4"
+    }
+   ]
+  }
+ },
+ {
+  "event": "messages",
+  "data": [
+   {
+    "id": "larch-d5442a89b9c2",
+    "type": "AIMessageChunk",
+    "content": "I"
+   },
+   {}
+  ]
+ },
+ {
+  "event": "messages",
+  "data": [
+   {
+    "id": "larch-d5442a89b9c2",
+    "type": "AIMessageChunk",
+    "content": " have"
+   },
+   {}
+  ]
+ },
+ {
+  "event": "messages",
+  "data": [
+   {
+    "id": "larch-d5442a89b9c2",
+    "type": "AIMessageChunk",
+    "content": " refunded"
+   },
+   {}
+  ]
+ }
+]

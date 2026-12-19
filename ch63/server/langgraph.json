@@ -1,0 +1,3 @@
+{"dependencies": ["."],
+ "graphs": {"desk": "./app.py:graph"},
+ "auth": {"path": "./auth.py:auth", "disable_studio_auth": true}}

@@ -1,0 +1,137 @@
+interactions:
+- request:
+    body: '{"model":"larch-sim-1","stream":false,"messages":[{"content":"Where is
+      my order LL-12006? sofia.brandt@mailhaven.example","role":"user"}],"tools":[{"type":"function","function":{"name":"get_order","description":"Look
+      up an order: items, status, totals, payment, refunds, delivery date and days
+      since delivery. Only use it after the customer has given both the order id and
+      the email address on the order, and check that the email matches.","parameters":{"properties":{"order_id":{"description":"Order
+      id such as LL-10423.","type":"string"}},"required":["order_id"],"type":"object"}}},{"type":"function","function":{"name":"track_shipment","description":"Track
+      an order''s parcel: carrier, tracking code, status, scan events, ETA and days
+      since the last scan.","parameters":{"properties":{"order_id":{"description":"Order
+      id such as LL-12006.","type":"string"}},"required":["order_id"],"type":"object"}}}]}'
+    headers:
+      accept:
+      - application/json
+      accept-encoding:
+      - gzip, deflate, zstd
+      connection:
+      - keep-alive
+      content-length:
+      - '904'
+      content-type:
+      - application/json
+      host:
+      - 127.0.0.1:21490
+      x-stainless-async:
+      - 'false'
+      x-stainless-lang:
+      - python
+      x-stainless-package-version:
+      - 3.69.1
+      x-stainless-raw-response:
+      - 'true'
+      x-stainless-retry-count:
+      - '0'
+      x-stainless-runtime:
+      - CPython
+    method: POST
+    uri: http://127.0.0.1:21490/v1/chat/completions
+  response:
+    body:
+      string: '{"id": "chatcmpl-fb142f459e8119d26e2191b5", "object": "chat.completion",
+        "created": 1796115600, "model": "larch-sim-1", "choices": [{"index": 0, "message":
+        {"role": "assistant", "content": null, "refusal": null, "tool_calls": [{"id":
+        "call_0b9ef429_0_track_shipment", "type": "function", "function": {"name":
+        "track_shipment", "arguments": "{\"order_id\":\"LL-12006\"}"}}]}, "logprobs":
+        null, "finish_reason": "tool_calls"}], "usage": {"prompt_tokens": 321, "completion_tokens":
+        18, "total_tokens": 339}, "system_fingerprint": "fp_larch_wire_1"}'
+    headers:
+      connection:
+      - close
+      content-length:
+      - '545'
+      content-type:
+      - application/json
+      date:
+      - Fri, 18 Dec 2026 17:16:08 GMT
+      server:
+      - larch-wire/1.0
+      x-request-id:
+      - req_larch_000001
+    status:
+      code: 200
+      message: OK
+- request:
+    body: '{"model":"larch-sim-1","stream":false,"messages":[{"content":"Where is
+      my order LL-12006? sofia.brandt@mailhaven.example","role":"user"},{"content":null,"role":"assistant","tool_calls":[{"type":"function","id":"call_0b9ef429_0_track_shipment","function":{"name":"track_shipment","arguments":"{\"order_id\":
+      \"LL-12006\"}"}}]},{"content":"{\"order_id\": \"LL-12006\", \"carrier\": \"Pinecrest
+      Parcel\", \"tracking\": \"PP5895484918\", \"status\": \"in_transit\", \"shipped_at\":
+      \"2026-11-18T17:10:00\", \"eta\": \"2026-11-27\", \"delivered_at\": null, \"late\":
+      true, \"events\": [{\"time\": \"2026-11-18T14:20:00\", \"location\": \"Quarry
+      Falls, OR\", \"description\": \"Shipping label created\"}, {\"time\": \"2026-11-18T17:10:00\",
+      \"location\": \"Quarry Falls, OR\", \"description\": \"Picked up by carrier\"},
+      {\"time\": \"2026-11-19T03:40:00\", \"location\": \"Salem, OR\", \"description\":
+      \"Departed carrier facility\"}, {\"time\": \"2026-11-23T06:12:00\", \"location\":
+      \"Salt Lake City, UT\", \"description\": \"Arrived at sorting hub\"}], \"last_event_at\":
+      \"2026-11-23T06:12:00\", \"days_since_last_event\": 8}","role":"tool","tool_call_id":"call_0b9ef429_0_track_shipment"}],"tools":[{"type":"function","function":{"name":"get_order","description":"Look
+      up an order: items, status, totals, payment, refunds, delivery date and days
+      since delivery. Only use it after the customer has given both the order id and
+      the email address on the order, and check that the email matches.","parameters":{"properties":{"order_id":{"description":"Order
+      id such as LL-10423.","type":"string"}},"required":["order_id"],"type":"object"}}},{"type":"function","function":{"name":"track_shipment","description":"Track
+      an order''s parcel: carrier, tracking code, status, scan events, ETA and days
+      since the last scan.","parameters":{"properties":{"order_id":{"description":"Order
+      id such as LL-12006.","type":"string"}},"required":["order_id"],"type":"object"}}}]}'
+    headers:
+      accept:
+      - application/json
+      accept-encoding:
+      - gzip, deflate, zstd
+      connection:
+      - keep-alive
+      content-length:
+      - '1955'
+      content-type:
+      - application/json
+      host:
+      - 127.0.0.1:21490
+      x-stainless-async:
+      - 'false'
+      x-stainless-lang:
+      - python
+      x-stainless-package-version:
+      - 3.69.1
+      x-stainless-raw-response:
+      - 'true'
+      x-stainless-retry-count:
+      - '0'
+      x-stainless-runtime:
+      - CPython
+    method: POST
+    uri: http://127.0.0.1:21490/v1/chat/completions
+  response:
+    body:
+      string: '{"id": "chatcmpl-17b3d16ea3fe42f4191e8fda", "object": "chat.completion",
+        "created": 1796115600, "model": "larch-sim-1", "choices": [{"index": 0, "message":
+        {"role": "assistant", "content": "Order LL-12006 is late: it is in transit
+        with Pinecrest Parcel (tracking PP5895484918). The last scan was \"Arrived
+        at sorting hub\" in Salt Lake City on November 23, 2026. There has been no
+        new scan for 8 days. It shipped on November 18, 2026.", "refusal": null},
+        "logprobs": null, "finish_reason": "stop"}], "usage": {"prompt_tokens": 679,
+        "completion_tokens": 73, "total_tokens": 752}, "system_fingerprint": "fp_larch_wire_1"}'
+    headers:
+      connection:
+      - close
+      content-length:
+      - '619'
+      content-type:
+      - application/json
+      date:
+      - Fri, 18 Dec 2026 17:16:08 GMT
+      server:
+      - larch-wire/1.0
+      x-request-id:
+      - req_larch_000002
+    status:
+      code: 200
+      message: OK
+version: 1

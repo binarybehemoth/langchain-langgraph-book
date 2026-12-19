@@ -1,0 +1,293 @@
+# Small hand-written lists used by larch.shop.db (one entry per line).
+# Sections start with [name]. All names and domains are invented.
+
+[first]
+Abby
+Adrian
+Aiko
+Alba
+Alejandro
+Amara
+Andre
+Anika
+Arjun
+Astrid
+Beatriz
+Benedikt
+Bianca
+Bram
+Callum
+Camila
+Celeste
+Chidi
+Clara
+Colm
+Dalia
+Dante
+Delphine
+Desmond
+Elif
+Emeka
+Esther
+Ezra
+Farah
+Felix
+Fiona
+Gabriel
+Greta
+Hamza
+Hana
+Ingrid
+Isaac
+Ivy
+Jasper
+Jun
+Kamala
+Keanu
+Kirsten
+Lars
+Leila
+Lena
+Leon
+Lucia
+Luka
+Mabel
+Malik
+Marisol
+Mateo
+Mira
+Nadia
+Nikhil
+Nina
+Odette
+Olu
+Omar
+Paloma
+Pavel
+Quinn
+Rafael
+Ravi
+Rosalind
+Ruth
+Sabine
+Samir
+Sanna
+Selin
+Silas
+Soren
+Tamsin
+Teodor
+Thea
+Tobias
+Uma
+Vera
+Wren
+Xavier
+Yara
+Yusuf
+Zane
+Zofia
+
+[last]
+Abara
+Achebe
+Albrecht
+Alvarez
+Andersen
+Arnaud
+Bakker
+Barros
+Bellamy
+Bergstrom
+Bianchi
+Calloway
+Castillo
+Chandra
+Corrigan
+Dahl
+Delacroix
+Demir
+Duarte
+Eastman
+Ebner
+Esposito
+Falk
+Ferreira
+Fitzgerald
+Garnier
+Gallo
+Haddad
+Hartmann
+Holloway
+Ibsen
+Ishikawa
+Jansen
+Jovanovic
+Kaur
+Keane
+Kovac
+Lambert
+Larkin
+Lemaire
+Lindholm
+Lucero
+Madsen
+Mahmoud
+Marchetti
+Moreau
+Nakamura
+Navarro
+Nieminen
+Novak
+Oduya
+Okonkwo
+Ostrowski
+Pacheco
+Petrov
+Quintero
+Rahman
+Rasmussen
+Renner
+Rossi
+Sabo
+Salazar
+Sandoval
+Schaefer
+Silva
+Sorensen
+Takeda
+Tavares
+Thorne
+Ueda
+Valdez
+Varga
+Vasquez
+Voss
+Wakefield
+Weller
+Whitlock
+Yilmaz
+Young
+Zamora
+Zielinski
+
+[domains]
+fernmail.example
+quartzpost.example
+bluemoor.example
+mailhaven.example
+northwire.example
+pinepost.example
+riverlink.example
+cobaltmail.example
+meadowbox.example
+sunpost.example
+kitemail.example
+trailinbox.example
+
+# city|country (US cities carry the state)
+[cities]
+Portland, OR|US
+Seattle, WA|US
+Boise, ID|US
+Denver, CO|US
+Salt Lake City, UT|US
+Bend, OR|US
+Spokane, WA|US
+Sacramento, CA|US
+San Diego, CA|US
+Phoenix, AZ|US
+Austin, TX|US
+Minneapolis, MN|US
+Madison, WI|US
+Chicago, IL|US
+Asheville, NC|US
+Burlington, VT|US
+Boston, MA|US
+Brooklyn, NY|US
+Ann Arbor, MI|US
+Missoula, MT|US
+Flagstaff, AZ|US
+Albuquerque, NM|US
+Boulder, CO|US
+Eugene, OR|US
+Tacoma, WA|US
+Anchorage, AK|US
+Honolulu, HI|US
+Atlanta, GA|US
+Pittsburgh, PA|US
+Richmond, VA|US
+Duluth, MN|US
+Reno, NV|US
+Bozeman, MT|US
+Fort Collins, CO|US
+Santa Fe, NM|US
+Charlotte, NC|US
+Columbus, OH|US
+Kansas City, MO|US
+Nashville, TN|US
+Vancouver|Canada
+Calgary|Canada
+Toronto|Canada
+Montreal|Canada
+Monterrey|Mexico
+Guadalajara|Mexico
+Manchester|United Kingdom
+Edinburgh|United Kingdom
+Munich|Germany
+Hamburg|Germany
+Lyon|France
+Utrecht|Netherlands
+Bergen|Norway
+Bern|Switzerland
+Hobart|Australia
+Brisbane|Australia
+Wellington|New Zealand
+Sapporo|Japan
+Busan|South Korea
+Singapore|Singapore
+
+# carrier sorting hubs used in tracking events
+[hubs]
+Salem, OR
+Sacramento, CA
+Reno, NV
+Salt Lake City, UT
+Spokane, WA
+Denver, CO
+Kansas City, MO
+Chicago, IL
+Minneapolis, MN
+Columbus, OH
+Pittsburgh, PA
+Atlanta, GA
+Hartford, CT
+Dallas, TX
+
+[notes]
+Please leave the parcel behind the side gate.
+Gift for my dad, please keep prices out of the box.
+Deliver to the front desk, the building has a mailroom.
+If nobody answers, leave it with the neighbor at number 12.
+Ring the bell twice. The dog barks but is friendly.
+Please do not leave on the porch, packages get stolen here.
+Business address, open 9 to 5 on weekdays.
+Use the back entrance off the alley.
+This is a birthday present, thank you!
+Call me when you are close, the buzzer is broken.
+Leave in the blue cooler by the garage.
+Apartment 4B, code for the lobby door is on file.
+
+# reason|free  (free = 1 when return shipping is free)
+[return_reasons]
+Did not fit|0
+Changed my mind|0
+Too heavy for my trips|0
+Color is different from the photos|0
+Bought the wrong size|0
+Ordered two by mistake|0
+Found a model that suits me better|0
+Arrived damaged|1
+Wrong item was sent|1
+Defective: zipper broke on the first day|1
+Defective: does not hold air|1

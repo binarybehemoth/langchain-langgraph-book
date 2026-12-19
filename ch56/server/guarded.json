@@ -1,0 +1,6 @@
+{
+  "dependencies": [".", "../.."],
+  "graphs": {"support": "./support.py:graph"},
+  "auth": {"path": "./auth.py:auth", "disable_studio_auth": true},
+  "http": {"app": "./web.py:app", "enable_custom_route_auth": true}
+}

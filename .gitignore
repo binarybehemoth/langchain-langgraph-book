@@ -1,0 +1,11 @@
+# environments, caches, keys, and what running the listings creates
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.benchmarks/
+node_modules/
+.env
+.env.*
+.langgraph_api/

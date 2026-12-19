@@ -1,0 +1,169 @@
+# Larch & Lantern product catalog (hand-written seed data).
+# One product per line: sku|name|brand|price|weight_g|flags|feature
+# The category follows from the SKU prefix (see db.CATEGORIES).
+# Flags: C = clearance (final sale), I = stove with igniter,
+#        X = consumable (no warranty), H = fuel (US ground only),
+#        B = large lithium battery (no international shipping).
+#
+# tents
+TNT-2017|Larch Line Summit 2 Tent|Larch Line|299.00|2180||Two-person three-season tent with two doors, two vestibules and a color-coded pole clip system
+TNT-2041|Larch Line Summit 3 Tent|Larch Line|349.00|2650||Three-person three-season tent with two doors, a high-volume hub pole and a fully taped rain fly
+TNT-2052|Larch Line Bivy Shelter|Larch Line|189.00|820||Waterproof one-person bivy with a single hoop to keep the mesh off your face
+TNT-2108|Northhollow Drift 1 Tent|Northhollow|229.00|1190||One-person trekking-pole tent that pitches with a single pole and six stakes
+TNT-2114|Northhollow Drift 2 Tent|Northhollow|279.00|1420||Two-person trekking-pole tent with two doors and a silicone-coated fly
+TNT-2136|Northhollow Basecamp 4 Tent|Northhollow|429.00|5900||Four-person family tent with near-vertical walls, a room divider and 6 ft of standing height
+TNT-2163|Northhollow Basecamp 6 Tent|Northhollow|549.00|8200||Six-person family tent with two rooms, a covered porch and a steel and fiberglass frame
+TNT-2205|Cairnway Ridge 2 Tent|Cairnway|199.00|2050||Two-person dome tent with a full fly and two vestibules, a solid value for weekend trips
+TNT-2217|Cairnway Ridge 3 Tent|Cairnway|249.00|2600||Three-person dome tent with a full fly, two doors and generous interior pockets
+TNT-2240|Cairnway Alpine 2 Tent|Cairnway|489.00|2900||Two-person four-season tent with a snow skirt, four crossing poles and strong guying points
+TNT-2311|Larch Line Trail Tarp 3x3|Larch Line|89.00|560||Square 3 by 3 meter tarp with 16 tie-outs for flat or A-frame pitches
+TNT-2318|Cairnway Camp Shelter 10x10|Cairnway|159.00|6100||Screened 10 by 10 ft shelter for camp kitchens and buggy evenings
+TNT-2402|Northhollow Drift 2 Footprint|Northhollow|49.00|290||Ground sheet cut to the shape of the Drift 2 floor to protect it from abrasion
+TNT-2407|Larch Line Summit 3 Footprint|Larch Line|45.00|340||Ground sheet for the Summit 3 that also allows a fly-and-footprint pitch
+TNT-2420|Cairnway Ridge 2 Tent (2025 Edition)|Cairnway|139.00|2100|C|Last season's two-person dome tent in moss green, same design as the current model
+TNT-2455|Larch Line Hammock Shelter|Larch Line|129.00|980||Camping hammock with an integrated bug net and a detachable rain tarp
+# sleeping bags
+SLB-2501|Northhollow Ember 20 Sleeping Bag|Northhollow|189.00|1250||Synthetic mummy bag rated to 20 F (-7 C) that stays warm when damp
+SLB-2507|Northhollow Ember 35 Sleeping Bag|Northhollow|139.00|980||Synthetic mummy bag rated to 35 F (2 C) for summer and shoulder seasons
+SLB-2512|Northhollow Hearth 0 Sleeping Bag|Northhollow|329.00|1650||Down mummy bag rated to 0 F (-18 C) with a draft collar and a water-resistant shell
+SLB-2520|Larch Line Down Quilt 30|Larch Line|249.00|640||Down quilt rated to 30 F (-1 C) with pad straps and a sewn foot box
+SLB-2524|Larch Line Kids Camp Bag|Larch Line|69.00|900||Rectangular kids bag rated to 40 F (4 C) with a glow-in-the-dark zipper pull
+SLB-2533|Cairnway Rectangular Camp Bag|Cairnway|89.00|1900||Roomy rectangular bag rated to 40 F (4 C) that unzips flat into a blanket
+SLB-2541|Cairnway Double Camp Bag|Cairnway|159.00|3400||Two-person rectangular bag rated to 35 F (2 C) with separate zippers on each side
+SLB-2550|Sablecrest Expedition -20 Sleeping Bag|Sablecrest|399.00|2100||Down expedition bag rated to -20 F (-29 C) with a baffled hood and a full-length draft tube
+SLB-2556|Larch Line Sleeping Bag Liner|Larch Line|39.00|260||Soft polyester liner that adds a few degrees of warmth and keeps your bag clean
+SLB-2562|Northhollow Summer Lite 50 Bag|Northhollow|99.00|620||Light synthetic bag rated to 50 F (10 C) that packs to the size of a water bottle
+SLB-2570|Larch Line Down Quilt 20|Larch Line|289.00|760||Down quilt rated to 20 F (-7 C) with a draft collar and pad straps
+SLB-2578|Northhollow Ember 20 Long Sleeping Bag|Northhollow|199.00|1320||Long version of the Ember 20 for sleepers up to 6 ft 6 in
+# sleeping pads
+PAD-2601|Northhollow Cloudrest Air Pad|Northhollow|149.00|480||Insulated air pad, R-value 4.2, 3 in thick, with a two-way valve
+PAD-2605|Northhollow Cloudrest Air Pad Wide|Northhollow|169.00|590||Wide 25 in version of the Cloudrest, R-value 4.2
+PAD-2612|Cairnway Foam Z Pad|Cairnway|39.00|410||Folding closed-cell foam pad, R-value 2.0, that cannot puncture
+PAD-2618|Larch Line Self-Inflating Pad|Larch Line|89.00|1100||Self-inflating foam and air pad, R-value 3.6, 1.5 in thick
+PAD-2624|Larch Line Self-Inflating Pad XL|Larch Line|109.00|1400||Extra long and wide self-inflating pad, R-value 3.6
+PAD-2630|Northhollow Winter Air Pad|Northhollow|189.00|620||Four-season air pad, R-value 7.0, for sleeping on snow
+PAD-2637|Cairnway Camp Mattress Double|Cairnway|129.00|2900||Double-size camp mattress with a built-in pump, for car camping
+PAD-2642|Northhollow Pillow Air|Northhollow|29.00|80||Inflatable pillow with a brushed cover and a one-breath valve
+PAD-2648|Cairnway Foam Sit Pad|Cairnway|19.00|60||Small foam pad for breaks on cold or wet ground
+PAD-2655|Northhollow Cloudrest Air Pad (2025 Edition)|Northhollow|99.00|490|C|Last season's Cloudrest in orange, R-value 4.2
+# packs
+PCK-3001|Larch Line Trailhead 28 Daypack|Larch Line|89.00|820||28-liter daypack with a ventilated back panel and a hydration sleeve
+PCK-3008|Larch Line Trailhead 18 Daypack|Larch Line|69.00|610||18-liter daypack for short hikes and travel days
+PCK-3015|Larch Line Ridgeline 50 Pack|Larch Line|229.00|1650||50-liter backpacking pack with an adjustable torso and a removable lid
+PCK-3022|Larch Line Ridgeline 65 Pack|Larch Line|269.00|1980||65-liter backpacking pack for long trips, load-rated to 50 lb
+PCK-3029|Larch Line Ridgeline 45 Women's Pack|Larch Line|219.00|1560||45-liter pack with a women-specific harness and hip belt
+PCK-3036|Cairnway Venture 40 Pack|Cairnway|159.00|1400||40-liter pack for weekend trips with a front stretch pocket
+PCK-3043|Cairnway Venture 60 Pack|Cairnway|199.00|1850||60-liter pack with a sleeping bag compartment and side zip access
+PCK-3050|Cairnway Hydration Vest 12|Cairnway|79.00|380||12-liter running and fast-hiking vest with two soft flask pockets
+PCK-3057|Cairnway Kids Trail 15 Pack|Cairnway|49.00|420||15-liter pack sized for children aged 6 to 12
+PCK-3064|Sablecrest Expedition 80 Pack|Sablecrest|329.00|2600||80-liter expedition pack with a load-transfer frame and ice tool loops
+PCK-3071|Larch Line Waist Pack 3|Larch Line|35.00|180||3-liter waist pack for phone, snacks and a light layer
+PCK-3078|Larch Line Pack Rain Cover M|Larch Line|25.00|120||Rain cover for packs from 35 to 55 liters
+PCK-3085|Cairnway Child Carrier|Cairnway|279.00|3100||Framed child carrier with a sunshade and a kickstand
+PCK-3092|Larch Line Duffel 60|Larch Line|99.00|1150||60-liter coated duffel with backpack straps
+PCK-3099|Sablecrest Alpine 35 Pack|Sablecrest|179.00|1100||35-liter climbing pack with a rope strap and a removable frame sheet
+PCK-3106|Cairnway Venture 40 Pack (2025 Edition)|Cairnway|109.00|1420|C|Last season's Venture 40 in slate blue
+# boots and other footwear
+BOT-4402|Stonebrook Ridgeway Low Shoe|Stonebrook|139.00|820||Low-cut hiking shoe with a grippy lug sole and a padded collar
+BOT-4415|Stonebrook Ridgeway Mid Boot|Stonebrook|169.00|1050||Mid-height waterproof hiking boot with a nubuck upper and a cushioned midsole
+BOT-4421|Stonebrook Ridgeway Mid Boot Women's|Stonebrook|169.00|940||Women's mid-height waterproof hiking boot on a narrower last
+BOT-4433|Stonebrook Summit Waterproof Boot|Stonebrook|229.00|1400||Full-grain leather backpacking boot with a waterproof membrane and a stiff shank
+BOT-4440|Stonebrook Summit Waterproof Boot Women's|Stonebrook|229.00|1250||Women's version of the Summit backpacking boot
+BOT-4452|Stonebrook Trail Runner 2|Stonebrook|129.00|590||Light trail running shoe with a rock plate and a 6 mm drop
+BOT-4458|Stonebrook Trail Runner 2 Women's|Stonebrook|129.00|520||Women's trail running shoe with a rock plate and a 6 mm drop
+BOT-4466|Sablecrest Winter Pac Boot|Sablecrest|189.00|1700||Insulated winter boot with a removable felt liner, comfortable to -25 F
+BOT-4471|Stonebrook Approach Shoe|Stonebrook|149.00|860||Sticky-rubber approach shoe for scrambles and rocky trails
+BOT-4480|Larch Line Camp Slipper|Larch Line|49.00|380||Insulated camp slipper with a packable sole
+BOT-4486|Stonebrook Kids Trek Boot|Stonebrook|79.00|620||Waterproof kids hiking boot with a hook-and-loop strap
+BOT-4493|Stonebrook Alpine Mountaineering Boot|Stonebrook|259.00|1900||Insulated mountaineering boot compatible with strap-on crampons
+BOT-4499|Stonebrook Ridgeway Mid Boot (2025 Edition)|Stonebrook|119.00|1060|C|Last season's Ridgeway Mid in dark brown
+BOT-4505|Stonebrook Water Sandal|Stonebrook|69.00|480||Quick-drying sandal with a toe bumper for river crossings
+# stoves
+STV-3302|Emberline Spark 1 Stove|Emberline|39.00|85||Compact canister stove without an igniter, light it with a match or a lighter
+STV-3310|Emberline Spark 2 Stove|Emberline|54.00|95|I|Compact canister stove with a push-button piezo igniter and a wide burner head
+STV-3318|Emberline Flash Cook System|Emberline|129.00|450|I|Integrated canister stove and 1-liter pot that boils water in about 3 minutes
+STV-3325|Emberline Twin Burner Camp Stove|Emberline|149.00|4300|I|Two-burner propane camp stove with wind panels and matchless ignition
+STV-3331|Emberline Twin Burner Camp Stove (2025 Edition)|Emberline|99.00|4300|CI|Last season's two-burner propane stove
+STV-3337|Emberline Multifuel Expedition Stove|Emberline|169.00|380||Liquid-fuel stove that burns white gas, kerosene or canister fuel
+STV-3344|Emberline Alcohol Stove|Emberline|24.00|40||Simple brass alcohol stove with a simmer ring
+STV-3350|Cairnway Folding Wood Stove|Cairnway|45.00|520||Folding steel stove that burns twigs and pinecones
+STV-3356|Emberline Simmer Pro Stove|Emberline|79.00|110|I|Canister stove with a precise simmer valve and a piezo igniter
+STV-3362|Emberline Flash Cook System Mini|Emberline|99.00|360|I|Smaller integrated stove with a 0.8-liter pot
+STV-3368|Cairnway Single Burner Butane Stove|Cairnway|34.00|1300|I|Tabletop butane stove in a carry case
+STV-3375|Emberline Backcountry Grill|Emberline|59.00|600||Folding grill grate and windscreen for small canister stoves
+# cookware
+CKW-3501|Emberline Titanium Pot 750|Emberline|49.00|105||750 ml titanium pot with a lid that doubles as a strainer
+CKW-3507|Emberline Cook Set 2|Emberline|59.00|520||Hard-anodized aluminum cook set for two with nesting bowls
+CKW-3514|Emberline Camp Kettle 1L|Emberline|34.00|260||1-liter aluminum kettle with a folding handle
+CKW-3520|Larch Line Titanium Spork|Larch Line|9.00|18||Titanium spork with a polished bowl
+CKW-3526|Larch Line Insulated Mug|Larch Line|22.00|220||Double-wall insulated mug with a sliding lid
+CKW-3533|Cairnway Family Cook Set|Cairnway|89.00|1900||Stainless cook set for four with two pots, a pan and plates
+CKW-3539|Emberline Frying Pan 8 in|Emberline|39.00|340||8-inch nonstick frying pan with a folding handle
+CKW-3545|Larch Line Collapsible Bowl Set|Larch Line|18.00|160||Two silicone bowls that collapse flat
+CKW-3551|Cairnway Camp Kitchen Utensil Kit|Cairnway|29.00|300||Spatula, ladle, tongs and a cutting board in a roll-up case
+CKW-3558|Emberline Trail Coffee Press|Emberline|24.00|200||Press insert that fits most 1-liter pots
+CKW-3564|Quillwater Collapsible Sink 10L|Quillwater|19.00|190||10-liter collapsible basin for washing dishes away from streams
+CKW-3570|Larch Line Bear Canister|Larch Line|79.00|1150||Hard-sided food canister that holds about five days of food
+# lights
+LGT-5101|Glowmoss Trailbeam 300 Headlamp|Glowmoss|39.00|85||300-lumen headlamp on three AAA batteries with a red night mode
+LGT-5108|Glowmoss Trailbeam 500 Headlamp|Glowmoss|59.00|95||500-lumen headlamp with a lock mode and a battery indicator
+LGT-5115|Glowmoss Trailbeam 900R Headlamp|Glowmoss|89.00|120||900-lumen rechargeable headlamp with a USB-C port and a spare battery option
+LGT-5122|Glowmoss Firefly Kids Headlamp|Glowmoss|19.00|60||Kids headlamp limited to 40 lumens with a soft strap
+LGT-5129|Glowmoss Hearth Lantern|Glowmoss|49.00|410||Rechargeable 400-lumen lantern that also charges a phone
+LGT-5136|Glowmoss Hearth Lantern Mini|Glowmoss|29.00|190||Pocket rechargeable lantern, 150 lumens
+LGT-5143|Glowmoss Beacon 1000 Lantern|Glowmoss|79.00|780||1000-lumen lantern on four D batteries with a dimmer
+LGT-5150|Larch Line Classic Lantern|Larch Line|35.00|520||Battery lantern on three AA batteries with a warm light setting
+LGT-5157|Glowmoss String Lights 25 ft|Glowmoss|24.00|230||25-ft string of warm LED lights powered by USB
+LGT-5164|Glowmoss Solar Lantern|Glowmoss|39.00|160||Collapsible solar lantern that charges in about 8 hours of sun
+LGT-5171|Glowmoss Pocket Flashlight 300|Glowmoss|25.00|70||300-lumen flashlight on one AA battery
+LGT-5178|Glowmoss Trailbeam 300 Headlamp (2025 Edition)|Glowmoss|24.00|85|C|Last season's Trailbeam 300 in gray
+LGT-5185|Glowmoss Spare Battery Cartridge|Glowmoss|19.00|40||Rechargeable spare battery for the Trailbeam 900R
+LGT-5192|Glowmoss Bike and Camp Light|Glowmoss|29.00|110||Clip-on light that works on a bike bar, a pack strap or a tent loop
+# electronics
+PWR-6001|Brightfen Cell 10K Power Bank|Brightfen|39.00|210||10,000 mAh power bank (37 Wh) with USB-C in and out
+PWR-6008|Brightfen Cell 20K Power Bank|Brightfen|59.00|360||20,000 mAh power bank (74 Wh) that can charge a laptop
+PWR-6015|Brightfen Solar Panel 15W|Brightfen|89.00|520||Foldable 15-watt solar panel with a USB port
+PWR-6022|Brightfen Solar Panel 28W|Brightfen|139.00|890||Foldable 28-watt solar panel with two USB ports
+PWR-6029|Brightfen Power Station 300|Brightfen|249.00|3200|B|288 Wh portable power station with AC, USB and 12 V outputs
+PWR-6036|Brightfen Trail GPS 2|Brightfen|199.00|180||Handheld GPS with preloaded topographic maps and a 20-hour battery
+PWR-6043|Brightfen Weather Radio|Brightfen|59.00|420||Hand-crank and solar weather radio with a flashlight
+PWR-6050|Brightfen Satellite Messenger|Brightfen|229.00|110||Two-way satellite messenger with an SOS button
+PWR-6057|Brightfen USB-C Cable Kit|Brightfen|15.00|90||Three short USB-C cables and a car adapter
+PWR-6064|Brightfen Cell 10K Power Bank (2025 Edition)|Brightfen|25.00|215|C|Last season's 10,000 mAh power bank
+# apparel
+APR-7101|Sablecrest Gale Shell Jacket|Sablecrest|189.00|360||Three-layer waterproof breathable shell with pit zips
+APR-7108|Sablecrest Gale Shell Jacket Women's|Sablecrest|189.00|330||Women's three-layer waterproof shell with pit zips
+APR-7115|Larch Line Featherline Down Jacket|Larch Line|199.00|340||800-fill down jacket that packs into its own pocket
+APR-7120|Sablecrest Gale Shell Jacket (2025 Edition)|Sablecrest|79.00|370|C|Last season's Gale shell in rust orange
+APR-7122|Larch Line Featherline Down Jacket Women's|Larch Line|199.00|310||Women's 800-fill down jacket
+APR-7129|Sablecrest Grid Fleece Midlayer|Sablecrest|89.00|300||Grid fleece pullover that breathes on the climb
+APR-7136|Larch Line Merino Base Layer Top|Larch Line|69.00|180||Midweight merino wool long-sleeve top
+APR-7143|Larch Line Merino Base Layer Bottom|Larch Line|64.00|170||Midweight merino wool leggings
+APR-7150|Sablecrest Trail Pants|Sablecrest|79.00|310||Stretch hiking pants with zip pockets
+APR-7157|Sablecrest Rain Pants|Sablecrest|99.00|260||Waterproof pants with full-length side zips
+APR-7164|Larch Line Merino Hiking Socks (2 Pairs)|Larch Line|26.00|120||Cushioned merino blend hiking socks, two pairs
+APR-7171|Larch Line Beanie|Larch Line|22.00|70||Merino blend beanie
+APR-7178|Sablecrest Insulated Gloves|Sablecrest|45.00|140||Insulated waterproof gloves with touchscreen fingertips
+APR-7185|Sablecrest Sun Hoodie|Sablecrest|55.00|200||Lightweight UPF 50 hoodie for desert and summer hiking
+APR-7192|Sablecrest Expedition Parka|Sablecrest|299.00|980||Long down parka for very cold, still conditions
+APR-7199|Larch Line Kids Rain Jacket|Larch Line|49.00|230||Waterproof kids jacket with reflective trim
+# water
+WTR-8001|Quillwater Squeeze Filter|Quillwater|39.00|85||Hollow-fiber squeeze filter that removes bacteria and protozoa
+WTR-8008|Quillwater Gravity Filter 4L|Quillwater|99.00|330||Hang-and-go 4-liter gravity filter for groups
+WTR-8015|Quillwater UV Purifier Pen|Quillwater|89.00|140||Rechargeable UV purifier that treats 1 liter in 90 seconds
+WTR-8022|Quillwater Purification Tablets (30)|Quillwater|12.00|20|X|Chlorine dioxide tablets, each treats 1 liter
+WTR-8029|Quillwater Insulated Bottle 750 ml|Quillwater|32.00|390||Vacuum-insulated steel bottle that keeps drinks cold for 24 hours
+WTR-8036|Quillwater Soft Flask 500 ml|Quillwater|19.00|30||Collapsible soft flask that fits running vests
+WTR-8043|Quillwater Hydration Reservoir 2L|Quillwater|36.00|190||2-liter reservoir with a quick-disconnect hose
+WTR-8050|Quillwater Gravity Replacement Cartridge|Quillwater|29.00|60|X|Replacement cartridge for the Gravity Filter 4L
+# accessories
+ACC-9001|Emberline Isobutane Fuel 230 g|Emberline|6.50|370|XH|230 g isobutane-propane canister for canister stoves
+ACC-9008|Emberline Isobutane Fuel 450 g|Emberline|9.50|640|XH|450 g isobutane-propane canister for longer trips
+ACC-9015|Cairnway Carbon Trekking Poles|Cairnway|129.00|440||Pair of three-section carbon poles with cork grips
+ACC-9022|Cairnway Aluminum Trekking Poles|Cairnway|69.00|560||Pair of adjustable aluminum poles with lever locks
+ACC-9029|Larch Line Tent and Pad Repair Kit|Larch Line|14.00|90||Patches, seam tape, a pole splint and adhesive for field repairs
+ACC-9036|Cairnway Camp Chair|Cairnway|59.00|1100||Folding camp chair with a cup holder, holds 250 lb
+ACC-9043|Cairnway Folding Table|Cairnway|79.00|2300||Roll-top aluminum table that seats four
+ACC-9050|Larch Line Trail First Aid Kit|Larch Line|34.00|280||First aid kit for two people on trips of up to three days
+ACC-9057|Sablecrest Gaiters|Sablecrest|39.00|220||Waterproof knee-high gaiters for snow and mud
+ACC-9064|Larch Line Seam Sealer and Waterproofing Kit|Larch Line|16.00|120|X|Seam sealer and spray-on water repellent for tents and jackets

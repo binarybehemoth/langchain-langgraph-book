@@ -1,0 +1,645 @@
+# Larch & Lantern product-review templates (hand-written seed data).
+# Format: "=== stars=N cat=<category or any> [tag=igniter]" header, then "Title: ..", then the review text.
+# Category reviews are written to fit every product of that category (tents include footprints, tarps and
+# shelters; packs include waist packs and duffels; boots include sandals and slippers; and so on).
+# tag=igniter marks stove reviews about a failed igniter; the generator uses them only for stoves flagged I.
+
+=== stars=5 cat=tents
+Title: Bone dry after two nights of rain
+Two nights of steady rain on the Olympic coast and not a drop got through. Pitching the {short} is quick once you've done it once in the backyard.
+
+=== stars=5 cat=tents
+Title: My son set it up himself
+Bought the {product} for my son's first scout campout. He got it up on his own, in the dark, with a headlamp in his teeth. That tells you how simple it is.
+
+=== stars=5 cat=tents
+Title: Shrugged off the wind
+We had gusts strong enough to knock over the camp chairs on a high plateau in Utah, and the {short} just sat there. Guy-outs and stake loops are all solidly stitched.
+
+=== stars=4 cat=tents
+Title: Great shelter, weak stakes
+The {short} itself is great and handled a gusty night on the lake shore. Two of the included stakes bent the first evening though, so I carry sturdier ones now.
+
+=== stars=4 cat=tents
+Title: Solid, on the heavy side
+Very well made and the materials feel tough. It's heavier in the pack than I hoped for solo trips, but for weekends with the car nearby it's ideal.
+
+=== stars=4 cat=tents
+Title: Some condensation on cold nights
+Kept the rain out without any trouble. On a 30 F night there was a fair bit of condensation by morning, and opening the vents helped. Still happy with it.
+
+=== stars=3 cat=tents
+Title: Does the job, fiddly to pack
+It works, but setup took longer than the video made it look, and getting it back into the stuff sack after a wet morning is a wrestling match.
+
+=== stars=3 cat=tents
+Title: Faded after one summer
+After a summer of desert trips the color has faded a lot and the fabric feels a little crisp. Still functional. I expected it to age better.
+
+=== stars=2 cat=tents
+Title: Seams leaked in steady rain
+The seams along the top let water in during a long steady rain. I had to seal them myself when I got home. For something brand new that's disappointing.
+
+=== stars=1 cat=tents
+Title: Tore on night two
+A gust caught it on our second night and the fabric ripped right at a tie-out point. Trip over. Going through a warranty claim now.
+
+=== stars=5 cat=sleeping-bags
+Title: Toasty and lofts fast
+Slept warm at 25 F in the {short} with just a base layer on. It lofts back up quickly after being stuffed all day, which matters on cold evenings.
+
+=== stars=5 cat=sleeping-bags
+Title: Best sleep I've had outdoors
+Soft inside, roomy enough to roll over, and the zipper never snagged once. I actually slept in on a camping trip for the first time in years.
+
+=== stars=5 cat=sleeping-bags
+Title: Packs smaller than expected
+Compresses down way smaller than I expected and disappears in the bottom of my pack. Warm, light, and the stitching looks really clean.
+
+=== stars=4 cat=sleeping-bags
+Title: Warm but snug in the shoulders
+Warm and well made, but I'm broad-shouldered (I wear an XL jacket) and it's snug up top. Side sleepers who move around a lot might want more room.
+
+=== stars=4 cat=sleeping-bags
+Title: Zipper catches now and then
+The zipper catches on the fabric every so often. Otherwise warm and comfy through a frosty week in the Sierra.
+
+=== stars=4 cat=sleeping-bags
+Title: Good for shoulder season
+Used the {short} on a week in the Smokies in late October and was comfortable most nights. On the coldest night I added a fleece and was fine.
+
+=== stars=3 cat=sleeping-bags
+Title: Rating is optimistic for me
+I sleep cold, and the rating feels optimistic. Great on mild nights, chilly as you get close to the limit. A warm sleeper might love it.
+
+=== stars=3 cat=sleeping-bags
+Title: Odd smell at first
+Had a strong chemical smell for the first week. It aired out on the balcony eventually and now it's fine. Warmth is okay, nothing special.
+
+=== stars=2 cat=sleeping-bags
+Title: Cold spots
+The insulation shifted toward the sides after a few nights and left thin spots over my chest. Shaking it out helps for an hour or so.
+
+=== stars=1 cat=sleeping-bags
+Title: zipper split first night
+zipper split open from the bottom on the first night and wouldnt stay closed. spent the night shivering. very frustrating
+
+=== stars=5 cat=sleeping-pads
+Title: Side sleeper approved
+As a side sleeper I've tried everything. The {short} is the first one where my hip doesn't end up on the ground by midnight.
+
+=== stars=5 cat=sleeping-pads
+Title: No cold from below
+Slept on frozen ground in November and felt nothing coming up through it. Bag on top, pad underneath, warm all night.
+
+=== stars=5 cat=sleeping-pads
+Title: Easy with cold hands
+Packs away without a fight and is simple to deal with in the morning, even with numb fingers. Comfortable from the first night.
+
+=== stars=4 cat=sleeping-pads
+Title: A bit noisy, very warm
+It crinkles when you roll over, which my wife was quick to point out, but it's warm and comfortable. I got used to the noise after a night.
+
+=== stars=4 cat=sleeping-pads
+Title: Comfortable, slightly narrow
+Takes a few minutes to get ready, but once it is, it's really comfortable. A touch narrow for me at 210 lb, my elbows hang off.
+
+=== stars=4 cat=sleeping-pads
+Title: Slippery surface
+My bag slides off it on any slope at all. Comfort and warmth are great though, so I just pitch on flatter ground.
+
+=== stars=3 cat=sleeping-pads
+Title: Comfortable but bulky
+Comfortable enough, but bigger and heavier in the pack than I hoped. It takes up a good third of my 50 liter bag.
+
+=== stars=3 cat=sleeping-pads
+Title: Fine for car camping
+Good for car camping. For backpacking it's more than I want to carry. Comfort is decent.
+
+=== stars=2 cat=sleeping-pads
+Title: Woke up on the ground
+Woke up on the ground twice on a three-night trip and couldn't find a cause. At home it seems fine, which is maddening.
+
+=== stars=1 cat=sleeping-pads
+Title: Came apart
+A seam started separating after the fourth night. Unusable now.
+
+=== stars=5 cat=packs
+Title: Forty miles and no complaints
+Carried the {short} for 40 miles on the Colorado Trail and never once wanted to take it off. Comfortable and well organized.
+
+=== stars=5 cat=packs
+Title: Tough as nails
+Dragged it through brush, scraped it on granite, tossed it in truck beds all summer. Barely a mark on it.
+
+=== stars=5 cat=packs
+Title: Everything has a place
+I can reach snacks, sunscreen and my phone without stopping. Small thing, huge difference on a long day.
+
+=== stars=4 cat=packs
+Title: Great but warm on the back
+Very well made and comfortable. My back gets sweaty on hot climbs, but that's probably true of anything I'd carry in July.
+
+=== stars=4 cat=packs
+Title: Buckles feel a bit thin
+Fabric and stitching are top notch. The buckles feel a little thin compared to the rest, though nothing has broken so far.
+
+=== stars=4 cat=packs
+Title: Good size, shallow pockets
+Fits everything I need if I pack sensibly. I wish the side pockets were deeper, my water bottle has fallen out twice.
+
+=== stars=3 cat=packs
+Title: Not for my build
+Well built, but it never sat right on me. I'm 5 ft 2 with a short torso. Probably great for someone taller.
+
+=== stars=3 cat=packs
+Title: Not very water resistant
+Contents got damp during a long drizzle in the Cascades. Everything else about it is fine. I'll use a liner from now on.
+
+=== stars=2 cat=packs
+Title: Straps rubbed me raw
+The straps rubbed my collarbone raw by day two. Tried every adjustment I could find. Maybe it's my shape, but I couldn't make it work.
+
+=== stars=1 cat=packs
+Title: Seam tore on a day hike
+The main seam tore open on a short day hike with a light load. Poor stitching.
+
+=== stars=5 cat=boots
+Title: Zero break-in
+Wore the {short} straight out of the box on a 9-mile hike. No blisters, no hot spots, nothing. Still can't quite believe it.
+
+=== stars=5 cat=boots
+Title: Grippy on wet rock
+Grip on wet rock is excellent. I felt sure-footed crossing a slick creek where my friends were sliding around.
+
+=== stars=5 cat=boots
+Title: My new everyday pair
+I'm on my feet all day at work and these have become my favorite. My knees thank me. - {first}
+
+=== stars=4 cat=boots
+Title: Runs a half size small
+Comfortable once I went a half size up. If you're between sizes I'd go with the bigger one.
+
+=== stars=4 cat=boots
+Title: Stiff at first
+Took a few walks around the neighborhood to soften up, and now they're great. Stiff for the first week.
+
+=== stars=4 cat=boots
+Title: Narrow toe box
+Good support and grip, but the toe box is narrow for my wide feet. Fine for a few hours, a bit pinchy on long days.
+
+=== stars=3 cat=boots
+Title: Damp toes eventually
+Dry for the first hour of wet snow and slush, then my toes started getting damp. Comfortable otherwise.
+
+=== stars=3 cat=boots
+Title: Heel slips
+My heel slips a little no matter how I adjust them. Otherwise decent and the sole grips well.
+
+=== stars=2 cat=boots
+Title: Wore out quickly
+The tread is already worn nearly smooth after one season of weekend hikes. Disappointed.
+
+=== stars=1 cat=boots
+Title: Blisters on both heels
+Gave me blisters on both heels on the very first walk. I couldn't get them comfortable no matter what socks I wore.
+
+=== stars=5 cat=stoves
+Title: Boils fast, packs small
+Boiled water for two dinners in no time on a breezy evening at the lake. Small, sturdy, and it lives in my cook kit now.
+
+=== stars=5 cat=stoves
+Title: Reliable in the cold
+Used the {short} every morning during a frosty week in the Tetons. It never let me down, even at first light.
+
+=== stars=5 cat=stoves
+Title: Stable and easy to clean
+I can set a full pot on it without any wobble. Wipes clean in a minute. Exactly what I wanted.
+
+=== stars=4 cat=stoves
+Title: Needs shelter from wind
+Cooks well, but on breezy days I have to block the wind with my pack or it takes ages.
+
+=== stars=4 cat=stoves
+Title: Compact and quick
+Small, light and quick. My only wish is a better storage case, the one it comes with is a bit flimsy.
+
+=== stars=4 cat=stoves
+Title: Takes a little practice
+Does what it should. It took me a couple of meals to get the flame just right, but now I can simmer oatmeal without burning it.
+
+=== stars=3 cat=stoves tag=igniter
+Title: Igniter quit after a month
+The stove itself is fine and heats evenly, but the igniter stopped sparking after about a month. I light it with a lighter now.
+
+=== stars=3 cat=stoves tag=igniter
+Title: Good burner, weak igniter
+Heats evenly and simmers well. The push-button igniter works maybe one try in five, so I always carry matches.
+
+=== stars=2 cat=stoves tag=igniter
+Title: Igniter never worked
+The igniter never clicked, not even out of the box. Had to borrow matches from the next campsite on night one.
+
+=== stars=2 cat=stoves tag=igniter
+Title: Igniter died on trip two
+The igniter button got stuck and then stopped sparking entirely on my second trip. Annoying, since that was the reason I chose the {short}.
+
+=== stars=2 cat=stoves tag=igniter
+Title: spark got weaker and weaker
+igniter spark got weaker every trip and now theres nothing at all. maybe the damp got to it? still should last longer than one season
+
+=== stars=1 cat=stoves
+Title: Wobbly and slow
+The pot wobbles and it took forever to get anything hot in even a light breeze. Not for me.
+
+=== stars=5 cat=cookware
+Title: Lives in my pack now
+Light, sturdy and easy to clean. It's been on every trip since it arrived.
+
+=== stars=5 cat=cookware
+Title: Two weeks on the river
+Used it every day on a two-week canoe trip and it still looks nearly new.
+
+=== stars=5 cat=cookware
+Title: Clever little design
+Packs down small and nests neatly with the rest of my kit. The small details are well thought out.
+
+=== stars=4 cat=cookware
+Title: Scratches easily
+Does the job well, but it picked up a few scratches after one season. Purely cosmetic.
+
+=== stars=4 cat=cookware
+Title: A bit bulky
+Well made, just takes up more room in the pack than I'd like. For car camping it's perfect.
+
+=== stars=4 cat=cookware
+Title: Easy to clean
+Nothing much sticks to it and a quick rinse is usually enough. A little heavy for long backpacking trips.
+
+=== stars=3 cat=cookware
+Title: It's fine
+It's fine. Nothing special, nothing wrong. Does what it says.
+
+=== stars=3 cat=cookware
+Title: Finish chipped
+The finish chipped after a few uses. Still works, just doesn't look great anymore.
+
+=== stars=2 cat=cookware
+Title: Feels flimsy
+Bent slightly the first time I packed it tightly. It feels flimsier than the photos suggest.
+
+=== stars=1 cat=cookware
+Title: Broke on day one
+Snapped on the first day of our trip. Not impressed at all.
+
+=== stars=5 cat=lights
+Title: Bright and simple
+Bright, simple to use, and the batteries lasted the whole long weekend.
+
+=== stars=5 cat=lights
+Title: Night hike essential
+Used the {short} for an early start to catch sunrise on the summit. Lit the trail perfectly and never flickered.
+
+=== stars=5 cat=lights
+Title: Nice warm light at camp
+The light is soft enough that it doesn't blind everyone at the picnic table, but bright enough to cook by.
+
+=== stars=4 cat=lights
+Title: Hard to use with gloves
+Works well, but the button is hard to find and press with winter gloves on.
+
+=== stars=4 cat=lights
+Title: Battery life a bit short on high
+Bright and light. On the highest setting the battery runs down faster than I expected. On low it lasts forever.
+
+=== stars=4 cat=lights
+Title: Survived a fall
+Dropped it onto rocks from about waist height and it still works. The clip or strap could be a little sturdier.
+
+=== stars=3 cat=lights
+Title: High is not that high
+The low setting is perfect in the tent, but the brightest setting isn't as bright as I hoped for trail use.
+
+=== stars=3 cat=lights
+Title: Turns itself on in my pack
+Keeps switching on inside my pack and draining the batteries. Otherwise a decent light.
+
+=== stars=2 cat=lights
+Title: Started flickering
+Started flickering after about a month. Fresh batteries didn't fix it.
+
+=== stars=1 cat=lights
+Title: Dead in a week
+Stopped working after a week. Nothing at all.
+
+=== stars=5 cat=electronics
+Title: Got us through a week off-grid
+Kept our phones and camera going for a full week in the backcountry. Never had to ration.
+
+=== stars=5 cat=electronics
+Title: Just works
+Rugged, easy to understand, and it just works every time I need it.
+
+=== stars=5 cat=electronics
+Title: Peace of mind
+My wife feels much better when I'm out alone, and setup took me ten minutes. That's worth a lot to us.
+
+=== stars=4 cat=electronics
+Title: Heavy but useful
+A bit heavier than I'd like for backpacking, but very useful on longer trips.
+
+=== stars=4 cat=electronics
+Title: Slow to charge itself
+Takes a long time to charge itself back up. Otherwise great.
+
+=== stars=4 cat=electronics
+Title: Survived the glove box
+Spent a summer rattling around in my truck and still works fine.
+
+=== stars=3 cat=electronics
+Title: Confusing instructions
+It does the job, but the instructions were confusing and I had to figure most of it out myself.
+
+=== stars=3 cat=electronics
+Title: Hates the cold
+Performance drops a lot below freezing. I keep it in an inside pocket now and it's better.
+
+=== stars=2 cat=electronics
+Title: Doesn't hold a charge
+After three months it barely holds a charge.
+
+=== stars=1 cat=electronics
+Title: Arrived dead
+Never powered on. Very disappointed.
+
+=== stars=5 cat=apparel
+Title: Warm on a windy ridge
+Wore it on a windy ridge in December and stayed warm and comfortable the whole day.
+
+=== stars=5 cat=apparel
+Title: Perfect fit
+I'm 5 ft 9, 160 lb, and the medium fits perfectly with a little room for a layer.
+
+=== stars=5 cat=apparel
+Title: No itch, no stink
+Wore it three days straight on a canoe trip. No itch and it didn't smell. Love it. - {first}
+
+=== stars=4 cat=apparel
+Title: Runs small
+Great quality but runs small. I ended up a size up from my usual.
+
+=== stars=4 cat=apparel
+Title: Wish the pockets were bigger
+Lovely fabric and comfortable all day. The pockets are smaller than I'd like.
+
+=== stars=4 cat=apparel
+Title: A little warm for climbing
+Very comfortable, though a bit warm when I'm working hard uphill.
+
+=== stars=3 cat=apparel
+Title: Color not as pictured
+The color looks quite different from the photos. Quality seems fine.
+
+=== stars=3 cat=apparel
+Title: Pilling already
+Started pilling after a few washes. Still comfortable.
+
+=== stars=2 cat=apparel
+Title: Seams rub under a pack
+The seams rub on my shoulders under pack straps. Fine around town, not on the trail.
+
+=== stars=1 cat=apparel
+Title: Shrank
+Shrank after one wash on cold. Now it doesn't fit at all.
+
+=== stars=5 cat=water
+Title: All summer, no problems
+Used it on every trip this summer, from streams and lakes, and never had a problem.
+
+=== stars=5 cat=water
+Title: Simple and reliable
+Simple, light and reliable. I don't even think about it anymore, it's just part of my kit.
+
+=== stars=5 cat=water
+Title: Bombproof
+Dropped it more times than I can count, once off a boulder. Still works perfectly.
+
+=== stars=4 cat=water
+Title: Slower with cold water
+Works well but it's slower than I'd like when the water is near freezing.
+
+=== stars=4 cat=water
+Title: Slight taste at first
+Water tasted a little off the first few times. Got better with use.
+
+=== stars=4 cat=water
+Title: Fits my side pocket
+Fits neatly in my side pocket and does what it says. Wish it were a little lighter.
+
+=== stars=3 cat=water
+Title: Fiddly with cold hands
+It works, but it's fiddly with cold hands on an early morning.
+
+=== stars=3 cat=water
+Title: Drips a bit
+Drips a little where the parts connect. Not a big deal, just annoying.
+
+=== stars=2 cat=water
+Title: Performance dropped quickly
+It worked great for a couple of weeks and then got noticeably worse.
+
+=== stars=1 cat=water
+Title: Cracked on trip two
+Cracked on the second trip. Couldn't use it for the rest of the week.
+
+=== stars=5 cat=accessories
+Title: Exactly what we needed
+Exactly what we needed for a week at the lake with the kids. Good quality, no surprises.
+
+=== stars=5 cat=accessories
+Title: Every weekend all summer
+Used it every weekend this summer and it's held up perfectly. Still looks almost new.
+
+=== stars=5 cat=accessories
+Title: Saved our trip
+Saved the day when we needed it most, halfway up a muddy trail in Vermont. Glad I had it with me.
+
+=== stars=4 cat=accessories
+Title: Good, a bit heavy
+Works well, a little heavier than I expected from the description.
+
+=== stars=4 cat=accessories
+Title: Simple and solid
+Solid and simple. Nothing fancy, and I like it that way.
+
+=== stars=4 cat=accessories
+Title: Instructions could be clearer
+Does the job. The instructions could be clearer, it took a couple of tries to get right.
+
+=== stars=3 cat=accessories
+Title: Average
+It's okay. Nothing to complain about, nothing to rave about.
+
+=== stars=3 cat=accessories
+Title: Smaller than expected
+Smaller than I expected from the photos. Works fine.
+
+=== stars=2 cat=accessories
+Title: Didn't last
+Started falling apart after a handful of uses on easy trips.
+
+=== stars=1 cat=accessories
+Title: Not as described
+Not what I expected from the description at all. Very disappointed.
+
+=== stars=5 cat=any
+Title: Exactly as described
+Exactly as described, arrived well packed, and it's already been out on two trips.
+
+=== stars=5 cat=any
+Title: He loves it
+Bought the {product} as a gift for my husband. He hasn't stopped talking about it.
+
+=== stars=5 cat=any
+Title: Third order, still impressed
+Third thing I've bought here and every one has been great. The {short} is no exception.
+
+=== stars=5 cat=any
+Title: Perfect
+Perfect.
+
+=== stars=5 cat=any
+Title: Better than I expected
+Honestly better than I expected. Well made, and you can tell someone cared about the details.
+
+=== stars=5 cat=any
+Title: Honeymoon tested
+Took the {short} on our honeymoon trek in the Andes. Wind, rain, sun, it handled all of it.
+
+=== stars=5 cat=any
+Title: Very good product
+Very good product, I am very happy with it. Quality is high and it came fast.
+
+=== stars=5 cat=any
+Title: Grandpa approved
+My grandson helped me order this online. I am 81 and it is easy to use and well made. I will tell my friends at the hiking club.
+
+=== stars=5 cat=any
+Title: Great for a beginner
+I'm new to all of this and the {short} made my first trips so much easier. No regrets at all.
+
+=== stars=5 cat=any
+Title: love it
+love it!! used it all fall, no complaints whatsoever
+
+=== stars=5 cat=any
+Title: Quality you can feel
+You can feel the quality the moment you pick it up. Nothing rattles, nothing feels flimsy.
+
+=== stars=5 cat=any
+Title: Held up to a whole season
+A full season of hard use, from the desert in spring to the mountains in October. Still going strong.
+
+=== stars=5 cat=any
+Title: Outstanding
+Outstanding. Does exactly what it should and looks good doing it. - {first}
+
+=== stars=5 cat=any
+Title: My daughter's favorite
+Bought it for my teenage daughter's first backpacking trip and now she won't let anyone else touch it.
+
+=== stars=4 cat=any
+Title: Good, too much packaging
+The {short} itself is great. There was a lot more packaging than it needed, though.
+
+=== stars=4 cat=any
+Title: Solid
+Solid piece of gear. Does what it should.
+
+=== stars=4 cat=any
+Title: Very nice, instructions thin
+Very nice and well made. The instructions are a single page and could explain a lot more.
+
+=== stars=4 cat=any
+Title: Wish there were more colors
+Works great. I just wish it came in more colors.
+
+=== stars=4 cat=any
+Title: Happy with it
+Happy with it overall. A couple of small things I'd change, but nothing that matters on the trail.
+
+=== stars=4 cat=any
+Title: Good first impression
+Only used it twice so far, but first impressions are very good. Will update after a longer trip.
+
+=== stars=4 cat=any
+Title: pretty good
+pretty good. a bit heavier then i thought but its sturdy
+
+=== stars=4 cat=any
+Title: Does the job well
+Does the job well. Not flashy, just dependable.
+
+=== stars=4 cat=any
+Title: Nice, took a while to arrive
+Nice quality and exactly what I wanted. Shipping took a few days longer than I hoped.
+
+=== stars=3 cat=any
+Title: It's okay
+It's okay. Not bad, not amazing. Probably fine for occasional use.
+
+=== stars=2 cat=any
+Title: Not for me
+Not for me. It feels well made, but it just didn't suit the way I camp.
+
+=== stars=2 cat=any
+Title: Arrived scuffed
+Arrived with a scuff and a small dent. Works, but I expected it to arrive in better shape.
+
+=== stars=2 cat=any
+Title: Expected better quality
+Expected better quality based on the photos. A few loose threads and rough edges.
+
+=== stars=2 cat=any
+Title: Description is misleading
+The description made it sound more capable than it is. Fine for light use only.
+
+=== stars=2 cat=any
+Title: useless instructions
+the instructions are useless and the {short} took me an hour to figure out. works now i guess
+
+=== stars=2 cat=any
+Title: Smaller than it looks
+Much smaller in person than it looks in the photos. Not what I needed.
+
+=== stars=1 cat=any
+Title: Broke almost immediately
+Broke on the second use. Very poor.
+
+=== stars=1 cat=any
+Title: Wrong item arrived
+I received the wrong item and the replacement took two weeks. The {short} itself seems fine, but the whole experience was bad.
+
+=== stars=1 cat=any
+Title: Would not buy again
+Would not buy again. Nothing about it worked the way I expected.
+
+=== stars=1 cat=any
+Title: Doesn't work
+Doesn't work. Simple as that.
+
+=== stars=1 cat=any
+Title: Sent it back
+Sent it back after one weekend. Poorly made and uncomfortable to use.
+
+=== stars=1 cat=any
+Title: Very disappointed
+Very dissapointed. I had high hopes for the {short} after all the good reviews.
+
+=== stars=1 cat=any
+Title: Fell apart
+Fell apart on the first trip. Pieces everywhere.
+
+=== stars=1 cat=any
+Title: Not worth the wait
+Waited ages for it to come back in stock, and it lasted one trip before failing.

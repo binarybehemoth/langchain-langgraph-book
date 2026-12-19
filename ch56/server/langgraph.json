@@ -1,0 +1,13 @@
+{
+  "python_version": "3.13",
+  "api_version": "0.17.10",
+  "image_distro": "wolfi",
+  "dependencies": [".", "../.."],
+  "graphs": {
+    "support": "./support.py:graph",
+    "refunds": {
+      "path": "./refunds.py:graph",
+      "description": "Refunds one line of an order."
+    }
+  }
+}

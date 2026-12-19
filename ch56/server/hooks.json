@@ -1,0 +1,12 @@
+{
+  "dependencies": [".", "../.."],
+  "graphs": {"refunds": "./refunds.py:graph"},
+  "webhooks": {
+    "url": {"allowed_domains": ["127.0.0.1"],
+            "allowed_ports": [21563],
+            "require_https": false, "disable_loopback": false},
+    "headers": {
+      "authorization": "Bearer ${{ env.LG_WEBHOOK_KEY }}"},
+    "allowed_fields": ["thread_id", "status", "error"]
+  }
+}

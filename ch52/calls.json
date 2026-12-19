@@ -1,0 +1,37 @@
+{
+ "found": {
+  "get_order": 38,
+  "track_shipment": 6,
+  "search_products": 7,
+  "check_stock": 3,
+  "search_handbook": 7,
+  "refund_order": 3,
+  "create_return": 3,
+  "get_customer": 4,
+  "list_orders": 1,
+  "create_ticket": 7,
+  "send_email": 1,
+  "get_product": 1
+ },
+ "wrong": {
+  "refund_order": 1
+ },
+ "missing": {
+  "track_shipment": 2,
+  "create_ticket": 2,
+  "get_order": 2,
+  "refund_order": 1,
+  "create_return": 1
+ },
+ "extra": {
+  "track_shipment": 3,
+  "search_products": 1,
+  "send_email": 2,
+  "get_customer": 3,
+  "check_stock": 1,
+  "search_handbook": 6,
+  "get_order": 2,
+  "create_return": 5,
+  "refund_order": 3
+ }
+}

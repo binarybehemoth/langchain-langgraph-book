@@ -1,0 +1,502 @@
+[
+  {
+    "ticket_id": "T-10001",
+    "created_at": "2025-12-13T17:52:00",
+    "channel": "email",
+    "email": "callummadsen43@kitemail.example",
+    "subject": "Size exchange after one hike",
+    "body": "Honest question: I wore the Stonebrook Ridgeway Mid Boot on one short hike and they're half a size too tight. Is an exchange still possible? They're clean, I brushed them off.\nCallum",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10009",
+    "created_at": "2025-12-30T19:07:00",
+    "channel": "form",
+    "email": "desmond.bakker@northwire.example",
+    "subject": "Is shipping refunded too?",
+    "body": "Quick question about my return of the Glowmoss Spare Battery Cartridge: will the original shipping charge also be refunded, or just the item?\nDesmond",
+    "priority": "normal",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10017",
+    "created_at": "2026-01-15T23:18:00",
+    "channel": "email",
+    "email": "amara_okonkwo@quartzpost.example",
+    "subject": "Away when parcel arrives",
+    "body": "Hello, my order LL-11523 is on its way with Northstar Global Post (tracking NS956876812US). I'll be out of town until next Wednesday. Can it be held at the depot instead of being left on my porch? I'd hate for it to sit out there for days.\nThanks,\nAmara Okonkwo",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10025",
+    "created_at": "2026-01-30T19:35:00",
+    "channel": "email",
+    "email": "odette.castillo@cobaltmail.example",
+    "subject": "Refund for the lost parcel?",
+    "body": "After your trace I was told order LL-10330 was lost and I'd get a refund. That was over two weeks ago and there's still nothing. I don't want a reshipment anymore, I just want my money back.\nOdette Castillo",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10033",
+    "created_at": "2026-02-19T21:11:00",
+    "channel": "chat",
+    "email": "emeka_falk@kitemail.example",
+    "subject": "packge damaged",
+    "body": "hi my packge came today all wet and ripped\nthe Cairnway Alpine 2 Tent inside seems ok?? but the box was a mess\nshould i be worried",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10041",
+    "created_at": "2026-03-02T09:40:00",
+    "channel": "chat",
+    "email": "ruth.achebe@northwire.example",
+    "subject": "gps maps",
+    "body": "does the trail gps 2 have maps for canada or just the us",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10049",
+    "created_at": "2026-03-08T16:24:00",
+    "channel": "email",
+    "email": "novak.yara@fernmail.example",
+    "subject": "Missed delivery three times",
+    "body": "The driver keeps coming at 11 in the morning when I'm at work. Third attempt notice today for tracking BJX649168048, and the note says the parcel will be returned to you if nobody is home next time. Can it be delivered to my work address instead? Or can I pick it up from Bluejay Express somewhere?\nYara",
+    "priority": "normal",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10057",
+    "created_at": "2026-03-14T13:19:00",
+    "channel": "form",
+    "email": "keanu_holloway@mailhaven.example",
+    "subject": "Why do you need my phone number?",
+    "body": "Why does checkout ask for a phone number? Do you share it with anyone? I'd rather not give it out.",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10065",
+    "created_at": "2026-03-22T18:29:00",
+    "channel": "email",
+    "email": "drasmussen@northwire.example",
+    "subject": "Hip belt buckle cracked - Ridgeline 65",
+    "body": "Hi folks, the hip belt buckle on my Larch Line Ridgeline 65 Pack cracked across the middle. I've had the pack about three years and honestly it's the best pack I've ever owned, it's been everywhere with me. I believe the Larch Line packs have a lifetime warranty? Could you send a replacement buckle? Happy to send photos.\nDesmond Rasmussen",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10073",
+    "created_at": "2026-03-28T19:47:00",
+    "channel": "form",
+    "email": "lkovac@northwire.example",
+    "subject": "Igniter on my stove stopped working",
+    "body": "The push-button igniter on my Simmer Pro Stove stopped clicking after maybe six uses. No spark at all. I can still light it with a lighter so it's not the end of the world, but the igniter is why I bought this one. Is this covered?\nLars",
+    "priority": "normal",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10081",
+    "created_at": "2026-04-04T15:59:00",
+    "channel": "form",
+    "email": "delacroix.camila@mailhaven.example",
+    "subject": "Where to drop off a return",
+    "body": "Got my return label for the Larch Line Merino Base Layer Top. Where can I drop off a Pinecrest Parcel package? Do they do pickups from home?\nCamila",
+    "priority": "low",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10089",
+    "created_at": "2026-04-10T19:21:00",
+    "channel": "chat",
+    "email": "pacheco.rosalind@mailhaven.example",
+    "subject": "retrun",
+    "body": "how do i retrun somthing? LL12859, the Larch Line Down Quilt 20. my kid doesnt like it",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10097",
+    "created_at": "2026-04-20T00:01:00",
+    "channel": "form",
+    "email": "greta.keane@riverlink.example",
+    "subject": "stitching comming apart",
+    "body": "the stitching on the Sablecrest Trail Pants is comming apart along the side seam, its been washed maybe twice on cold. bought it April 8. can i get a new one or do i need to send pictures first",
+    "priority": "low",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10105",
+    "created_at": "2026-04-29T21:06:00",
+    "channel": "form",
+    "email": "celeste_varga@pinepost.example",
+    "subject": "Signed for by someone I don't know",
+    "body": "Tracking PP5409632770 shows the package was delivered on April 22 and signed for by \"R. MORALES\". Nobody by that name lives here and I never got it.\nCeleste Varga",
+    "priority": "low",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10113",
+    "created_at": "2026-05-06T23:03:00",
+    "channel": "email",
+    "email": "nferreira@kitemail.example",
+    "subject": "Why did my points go down?",
+    "body": "My points balance dropped by a lot this week. I did return the Brightfen Satellite Messenger, but I kept everything else from that order. It feels like you took more than you should have.\nNadia",
+    "priority": "normal",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10121",
+    "created_at": "2026-05-10T19:35:00",
+    "channel": "email",
+    "email": "shartmann@bluemoor.example",
+    "subject": "Warranty on packs?",
+    "body": "Thinking about the Larch Line Trailhead 18 Daypack for a thru-hike next year. Is it true that some of your packs have a lifetime warranty? Which ones? Excited to finally upgrade from my old frame pack!\nSabine",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10129",
+    "created_at": "2026-05-15T16:57:00",
+    "channel": "email",
+    "email": "oduya.bianca@quartzpost.example",
+    "subject": "A small thank-you from a first-time camper",
+    "body": "Hello,\n\nI'm 54 and went camping for the first time this October, which my kids still can't believe. I was nervous about everything, especially the gear, so I spent a lot of time on your site and emailed your team twice with very basic questions. Both times someone wrote back with a patient, kind answer and never once made me feel silly.\n\nThe trip was three nights at a lake about two hours from home. It got colder than forecast, but I was warm, I cooked real meals, and I watched the sun come up over the water from my tent door. I'm already planning the next one.\n\nI don't need anything, I just wanted you to know it made a difference.\n\nWarmly,\nBianca Oduya",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10137",
+    "created_at": "2026-05-24T19:45:00",
+    "channel": "email",
+    "email": "callum_andersen@cobaltmail.example",
+    "subject": "Wholesale partnership - handmade camp mugs",
+    "body": "Hello Larch & Lantern team,\n\nI run a small pottery studio in Vermont making glazed stoneware camp mugs. We'd love to talk about a wholesale partnership. Who would be the right person to send a line sheet to?\n\nBest,\nCallum Andersen",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10145",
+    "created_at": "2026-05-28T18:29:00",
+    "channel": "email",
+    "email": "hamza.sandoval@bluemoor.example",
+    "subject": "Still no return label",
+    "body": "I started a return for the Cairnway Camp Shelter 10x10 (order LL-10880) four days ago and was told a prepaid label would be emailed. Nothing yet, and I checked spam. Can you resend it?\nHamza",
+    "priority": "normal",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10153",
+    "created_at": "2026-06-03T15:40:00",
+    "channel": "form",
+    "email": "arnaud.olu@northwire.example",
+    "subject": "Update saved address",
+    "body": "I moved. Where do I change the default shipping address in my profile? I can't find it on my phone.\nOlu Arnaud",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10161",
+    "created_at": "2026-06-09T14:04:00",
+    "channel": "email",
+    "email": "nieminen.desmond@pinepost.example",
+    "subject": "Pad won't hold air, leaving Thursday",
+    "body": "My Cloudrest Air Pad goes flat in about an hour. I did the bathtub test and can't find a hole, so I think it's the valve. We leave for the Wind Rivers on Thursday. Can you send a replacement quickly? I'll send this one back right away.\nDesmond Nieminen",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10169",
+    "created_at": "2026-06-13T19:27:00",
+    "channel": "chat",
+    "email": "emeka_falk@kitemail.example",
+    "subject": "exchange pad",
+    "body": "can i exchange the Northhollow Pillow Air for the wide one?\nits unused, just unrolled it once on the floor to check",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10177",
+    "created_at": "2026-06-19T13:40:00",
+    "channel": "email",
+    "email": "adrian.ishikawa@kitemail.example",
+    "subject": "Refund still missing after a month",
+    "body": "I returned the Emberline Isobutane Fuel 230 g from order LL-12786 more than a month ago. Your warehouse received it, I have the return tracking to prove it. No refund. I've written twice and got \"we're looking into it\" both times. I want my money back this week.\nAdrian Ishikawa",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10185",
+    "created_at": "2026-06-25T14:51:00",
+    "channel": "chat",
+    "email": "shartmann@bluemoor.example",
+    "subject": "weight",
+    "body": "packed weight of the Cairnway Foam Z Pad?",
+    "priority": "normal",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10193",
+    "created_at": "2026-06-29T20:11:00",
+    "channel": "email",
+    "email": "adrian.ishikawa@kitemail.example",
+    "subject": "Handle came loose",
+    "body": "Dear Larch and Lantern,\n\nThe handle on my Camp Kettle 1L has come loose and wobbles. I am worried about burning myself when the water is hot, so I have stopped using it. I have not had it very long. Please let me know what to do.\n\nKind regards,\nAdrian Ishikawa",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10201",
+    "created_at": "2026-07-05T19:42:00",
+    "channel": "email",
+    "email": "lgallo@pinepost.example",
+    "subject": "Tent for two adults and a dog",
+    "body": "Hi, we've loved every piece of gear we've bought from you, so you're our first stop! My partner and I backpack with our dog (a 60 lb shepherd mix). Which of your tents would fit all three of us without being too heavy? Is a 2-person enough or should we go for a 3?\nLeila",
+    "priority": "normal",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10209",
+    "created_at": "2026-07-13T12:59:00",
+    "channel": "email",
+    "email": "felixduarte96@bluemoor.example",
+    "subject": "Arrived broken, leaving Saturday",
+    "body": "Opened order LL10768 last night and the Larch Line Seam Sealer and Waterproofing Kit was crushed in the box. Clearly happened in transit, the box is flattened on one side. We leave for a 5-day trip on Saturday and I was counting on this. Is there any way to get a replacement sent express? I'll ship the broken one back however you want.\nFelix",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10217",
+    "created_at": "2026-07-18T21:39:00",
+    "channel": "email",
+    "email": "silasbarros90@mailhaven.example",
+    "subject": "Checking in on my order",
+    "body": "Hi there! So I ordered the Emberline Flash Cook System Mini on July 15 for a trip with my sister in a few weeks (our first backpacking trip since college, we're a little nervous). I got the shipping email on July 15 with tracking number PP2880987915, but the last scan was a couple of days ago in a city I've never heard of. Is that normal? I don't want to panic over nothing. If it's just slow that's fine, we've got time.\n\nThanks so much,\nSilas",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10225",
+    "created_at": "2026-07-25T00:33:00",
+    "channel": "chat",
+    "email": "desmond.bakker@northwire.example",
+    "subject": "tracking stuck",
+    "body": "my tracking PP3826664191 has said in transit since July 20. nothing else. i need this stuff by thursday for a hunting trip can u guys do somthing",
+    "priority": "normal",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10233",
+    "created_at": "2026-07-30T21:34:00",
+    "channel": "chat",
+    "email": "novak.wren@fernmail.example",
+    "subject": "upgrade shipping?",
+    "body": "Is it possible to upgrade LL-11826 to express now? It already says shipped but I'd pay the difference",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10241",
+    "created_at": "2026-08-03T16:40:00",
+    "channel": "email",
+    "email": "eliflucero4@mailhaven.example",
+    "subject": "Your return policy is ridiculous",
+    "body": "So I'm told I can't return the Cairnway Camp Shelter 10x10 because I \"used\" it. I set it up once in my living room to see if it was the right size. That's not using it. It's spotless. I want to send it back.\nElif",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10249",
+    "created_at": "2026-08-08T21:57:00",
+    "channel": "chat",
+    "email": "rosalind.duarte@bluemoor.example",
+    "subject": "delivery",
+    "body": "ordered August 4, stil not here. whats going on",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10257",
+    "created_at": "2026-08-16T20:56:00",
+    "channel": "email",
+    "email": "eabara@cobaltmail.example",
+    "subject": "Order I didn't place",
+    "body": "I got a confirmation for order LL-10544 for $366.00. I did not place this order. Somebody must be in my account. Please cancel it and tell me what else I need to do. I've already changed my password.\nEmeka",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10265",
+    "created_at": "2026-08-20T12:14:00",
+    "channel": "email",
+    "email": "callum_andersen@cobaltmail.example",
+    "subject": "Bag nowhere near its rating",
+    "body": "Used my Northhollow Hearth 0 Sleeping Bag last weekend on a night that was well above its temperature rating, with a good pad, base layers and a hat. I was shivering by 2 a.m. Either the bag is defective (the insulation looks clumped near the feet) or the rating is wrong. I'd like this looked at.\nCallum",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10273",
+    "created_at": "2026-08-26T18:32:00",
+    "channel": "email",
+    "email": "ruth.marchetti@riverlink.example",
+    "subject": "Delivery estimate for LL-10202",
+    "body": "Good morning,\nCould you tell me roughly when order LL-10202 should arrive? It shipped on August 21 with Pinecrest Parcel, but the tracking page doesn't give a delivery date. I'm not worried yet, I just want to plan around being home.\nThank you,\nRuth Marchetti",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10281",
+    "created_at": "2026-08-31T21:44:00",
+    "channel": "form",
+    "email": "xavierdelacroix44@meadowbox.example",
+    "subject": "stitching comming apart",
+    "body": "the stitching on the Larch Line Featherline Down Jacket Women's is comming apart along the side seam, its been washed maybe twice on cold. bought it August 18. can i get a new one or do i need to send pictures first",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10289",
+    "created_at": "2026-09-10T11:41:00",
+    "channel": "form",
+    "email": "benedikt_madsen@mailhaven.example",
+    "subject": "Do points expire?",
+    "body": "Really happy you started the Lantern Club, it's a nice touch. Do my points expire, though? I don't buy very often, maybe once a year.\nBenedikt",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10297",
+    "created_at": "2026-09-13T21:51:00",
+    "channel": "email",
+    "email": "oduya.anika@fernmail.example",
+    "subject": "Re: Your order has shipped",
+    "body": "Thanks for the shipping email. The tracking link in it just gives me an error page though. Can you send the tracking number again or tell me who the carrier is?\n\nSent from my phone",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10305",
+    "created_at": "2026-09-21T20:23:00",
+    "channel": "email",
+    "email": "sbellamy@mailhaven.example",
+    "subject": "Warranty on packs?",
+    "body": "Thinking about the Larch Line Ridgeline 65 Pack for a thru-hike next year. Is it true that some of your packs have a lifetime warranty? Which ones? Excited to finally upgrade from my old frame pack!\nSamir",
+    "priority": "normal",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10313",
+    "created_at": "2026-09-26T17:30:00",
+    "channel": "form",
+    "email": "rosalindlemaire93@trailinbox.example",
+    "subject": "Wrong item in my box",
+    "body": "I ordered the Sablecrest Insulated Gloves but the box had a kids' rain jacket in it instead. Order LL-10782. I need the right item sent and a label to send this one back.\nRosalind",
+    "priority": "normal",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10321",
+    "created_at": "2026-09-29T22:43:00",
+    "channel": "email",
+    "email": "fitzgerald.selin@quartzpost.example",
+    "subject": "Paid for express, got it days late",
+    "body": "I paid extra for express shipping on LL-12253 specifically because I needed the Sablecrest Expedition Parka for a weekend trip. It showed up on September 16, after the trip was over. Not happy. Express is supposed to be one or two days. I'd like the express charge back at the very least.\nSelin",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10329",
+    "created_at": "2026-10-05T22:24:00",
+    "channel": "email",
+    "email": "xavierdelacroix44@meadowbox.example",
+    "subject": "Arrived broken, leaving Saturday",
+    "body": "Opened order LL 12473 last night and the Northhollow Basecamp 6 Tent was crushed in the box. Clearly happened in transit, the box is flattened on one side. We leave for a 5-day trip on Saturday and I was counting on this. Is there any way to get a replacement sent express? I'll ship the broken one back however you want.\nXavier",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10337",
+    "created_at": "2026-10-10T11:10:00",
+    "channel": "email",
+    "email": "emekatakeda83@sunpost.example",
+    "subject": "You refunded me twice",
+    "body": "Hi, honest customer here. I got two refunds for the same return on order LL-10717. I think one of them is a mistake. Happy for you to take one back, just tell me how.\nEmeka Takeda",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10345",
+    "created_at": "2026-10-14T10:09:00",
+    "channel": "chat",
+    "email": "uma.mahmoud@northwire.example",
+    "subject": "weird login alert",
+    "body": "got an email saying new login from a device in another country??\nthat wasnt me\nwhat do i do. pls lock my account",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10353",
+    "created_at": "2026-10-19T16:58:00",
+    "channel": "chat",
+    "email": "odette_renner@riverlink.example",
+    "subject": "gps maps",
+    "body": "does the trail gps 2 have maps for canada or just the us",
+    "priority": "normal",
+    "status": "pending"
+  },
+  {
+    "ticket_id": "T-10361",
+    "created_at": "2026-10-27T17:57:00",
+    "channel": "email",
+    "email": "ngarnier@riverlink.example",
+    "subject": "Shoulder strap ripped out",
+    "body": "The shoulder strap stitching on my Sablecrest Expedition 80 Pack tore loose at the top after one overnight. The load was maybe 25 lb. I have a 4-day trip next week and can't use it like this. Order LL-11048. What can you do quickly?\nNikhil",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10369",
+    "created_at": "2026-11-06T17:20:00",
+    "channel": "form",
+    "email": "rosalindlemaire93@trailinbox.example",
+    "subject": "No movement",
+    "body": "PP7525170766 no update in over a week. Plese trace it.\nRosalind",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10377",
+    "created_at": "2026-11-12T23:22:00",
+    "channel": "chat",
+    "email": "esther_holloway@sunpost.example",
+    "subject": "tracking not working",
+    "body": "the tracking number PP7014376312 says \"not found\" on the carrier site. did you give me the wrong one?",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10385",
+    "created_at": "2026-11-19T17:05:00",
+    "channel": "email",
+    "email": "kamalaabara39@sunpost.example",
+    "subject": "Your return policy is ridiculous",
+    "body": "So I'm told I can't return the Cairnway Ridge 2 Tent (2025 Edition) because I \"used\" it. I set it up once in my living room to see if it was the right size. That's not using it. It's spotless. I want to send it back.\nKamala",
+    "priority": "normal",
+    "status": "solved"
+  },
+  {
+    "ticket_id": "T-10393",
+    "created_at": "2026-11-23T20:24:00",
+    "channel": "email",
+    "email": "smoreau@fernmail.example",
+    "subject": "Question about pad",
+    "body": "Hello, I want to know if the Larch Line Self-Inflating Pad is good for sleeping on snow. What is the R-value? I will camp in Norway in winter.\nThank you\nSoren",
+    "priority": "normal",
+    "status": "open"
+  }
+]
